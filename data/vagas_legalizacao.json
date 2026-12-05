@@ -1511,39 +1511,5 @@
     "state": "São Paulo",
     "country": "",
     "fonte": "Catho"
-  },
-  {
-    "id": "12843804",
-    "name": "MOTIVA | ESPECIALISTA JURÍDICO SOCIETÁRIO",
-    "workplaceType": "hybrid",
-    "jobUrl": "https://motiva.gupy.io/job/eyJqb2JJZCI6MTI4NDM4MDQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
-    "publishedDate": "2026-11-05T19:32:38.755Z",
-    "topic": "Societário",
-    "data_formatada_br": "05/11/2026 às 16:32",
-    "careerPageName": "Motiva",
-    "careerPageUrl": "",
-    "careerPageLogo": "https://attachments.gupy.io/production/companies/69997/career/211408/images/2025-05-09_19-16_companyLogoUrl.png",
-    "isRemoteWork": false,
-    "city": "São Paulo",
-    "state": "São Paulo",
-    "country": "",
-    "fonte": "Gupy"
-  },
-  {
-    "id": "li-4478468874",
-    "name": "Paralegal II - SP",
-    "workplaceType": "on-site",
-    "jobUrl": "https://br.linkedin.com/jobs/view/paralegal-ii-sp-at-mattos-filho-4478468874",
-    "publishedDate": "2026-11-05T15:00:00.000Z",
-    "topic": "Paralegal",
-    "data_formatada_br": "05/11/2026 às 12:00",
-    "careerPageName": "Mattos Filho",
-    "careerPageUrl": "",
-    "careerPageLogo": "",
-    "isRemoteWork": false,
-    "city": "São Paulo",
-    "state": "São Paulo",
-    "country": "",
-    "fonte": "LinkedIn"
   }
 ]
