@@ -1273,39 +1273,5 @@
     "state": "São Paulo",
     "country": "",
     "fonte": "Catho"
-  },
-  {
-    "id": "li-4489275319",
-    "name": "Analista Paralegal Jr.",
-    "workplaceType": "on-site",
-    "jobUrl": "https://br.linkedin.com/jobs/view/analista-paralegal-jr-at-corpservices-group-4489275319",
-    "publishedDate": "2026-11-12T15:00:00.000Z",
-    "topic": "Paralegal",
-    "data_formatada_br": "12/11/2026 às 12:00",
-    "careerPageName": "CorpServices Group",
-    "careerPageUrl": "",
-    "careerPageLogo": "",
-    "isRemoteWork": false,
-    "city": "São Paulo",
-    "state": "São Paulo",
-    "country": "",
-    "fonte": "LinkedIn"
-  },
-  {
-    "id": "ij-12213254",
-    "name": "Assistente Paralegal I",
-    "workplaceType": "on-site",
-    "jobUrl": "https://www.infojobs.com.br/vaga-de-assistente-paralegal-i-em-sao-paulo__12213254.aspx",
-    "publishedDate": "2026-11-12T14:38:00.000Z",
-    "topic": "Paralegal",
-    "data_formatada_br": "12/11/2026 às 11:38",
-    "careerPageName": "LFCONSULTORIA",
-    "careerPageUrl": "",
-    "careerPageLogo": "",
-    "isRemoteWork": false,
-    "city": "São Paulo",
-    "state": "São Paulo",
-    "country": "",
-    "fonte": "InfoJobs"
   }
 ]
