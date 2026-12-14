@@ -1808,2423 +1808,6 @@
       }
     ]
   },
-  "12993451": {
-    "fonte": "texto",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Acompanhar e analisar alertas no SIEM e demais ferramentas de segurança, realizando triagem, classificação por criticidade e ações iniciais de contenção."
-          },
-          {
-            "tipo": "item",
-            "texto": "Atuar no tratamento de incidentes em ambientes Corporativos, Digitais e de Soluções de Mídia (infraestrutura on-premises e em nuvem), acionando e escalonando casos críticos para as áreas responsáveis."
-          },
-          {
-            "tipo": "item",
-            "texto": "Gerenciar e atender demandas do catálogo de serviços dentro dos prazos de SLA estabelecidos, seguindo rigorosamente nossos runbooks e playbooks."
-          },
-          {
-            "tipo": "item",
-            "texto": "Recepcionar e registrar solicitações e incidentes via ServiceNow (módulos ITSM e SecOps), e-mail, Microsoft Teams e telefone."
-          },
-          {
-            "tipo": "item",
-            "texto": "Consolidar dados e gerar relatórios mensais com métricas, indicadores e estatísticas de incidentes atendidos."
-          },
-          {
-            "tipo": "item",
-            "texto": "Realizar troubleshooting técnico, participar de janelas de mudança (GMUDs), manter a documentação atualizada na Knowledge Base e atuar no reforço de monitoramento durante eventos e datas críticas (como períodos eleitorais)."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Formação: Ensino Médio Completo (curso técnico ou graduação em andamento na área de Tecnologia da Informação/Segurança será considerado um diferencial)."
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimentos Desejáveis: Noções de monitoramento de segurança (SIEM), redes, sistemas operacionais, ambientes em nuvem e ferramentas de ITSM (como ServiceNow)."
-          },
-          {
-            "tipo": "item",
-            "texto": "Perfil: Organização, atenção aos detalhes, boa comunicação para atendimento multicanal e facilidade para seguir processos estruturados sob pressão."
-          },
-          {
-            "tipo": "item",
-            "texto": "Informações adicionais🍛 Vale-alimentação ou vale-refeição"
-          },
-          {
-            "tipo": "item",
-            "texto": "👨🏼‍🎓 Desconto em cursos, universidades e instituições de idiomas"
-          },
-          {
-            "tipo": "item",
-            "texto": "📚 Academia Stefanini — plataforma com cursos on-line, gratuitos, atualizados e com certificado"
-          },
-          {
-            "tipo": "item",
-            "texto": "🗣 Mentoring"
-          },
-          {
-            "tipo": "item",
-            "texto": "💉 Clube de vantagens para consultas e exames"
-          },
-          {
-            "tipo": "item",
-            "texto": "🏥 Assistência médica"
-          },
-          {
-            "tipo": "item",
-            "texto": "🦷 Assistência odontológica"
-          },
-          {
-            "tipo": "item",
-            "texto": "💰 Clube de vantagens e descontos nos melhores estabelecimentos"
-          },
-          {
-            "tipo": "item",
-            "texto": "🛫 Clube de viagens"
-          },
-          {
-            "tipo": "item",
-            "texto": "🐶 Convênio para pets."
-          }
-        ]
-      }
-    ]
-  },
-  "12993575": {
-    "fonte": "texto",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Realizar auditorias de fechamento fiscais e presenciais nas operações, conforme escala estabelecida, garantindo a coleta de dados quantitativos e qualitativos"
-          },
-          {
-            "tipo": "item",
-            "texto": "Auxiliar na elaboração de documentos, planilhas e formulários diversos"
-          },
-          {
-            "tipo": "item",
-            "texto": "Apoiar atividades administrativas e demais rotinas do setor"
-          },
-          {
-            "tipo": "item",
-            "texto": "Participar dos treinamentos anuais e das reuniões de boas-vindas aos lojistas, em conjunto com o analista e o supervisor."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Vaga destinada a pessoas a partir de 16 anos"
-          },
-          {
-            "tipo": "item",
-            "texto": "Estar cursando o ensino médio ou o ensino técnico (nível médio)"
-          },
-          {
-            "tipo": "item",
-            "texto": "Desejável conhecimento básico do Pacote Office."
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "O que oferecemos para você:Bolsa auxílio"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vale Alimentação e refeição"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vale Transporte"
-          },
-          {
-            "tipo": "item",
-            "texto": "Wellz (serviço de apoio psicossocial)"
-          },
-          {
-            "tipo": "item",
-            "texto": "Saber Online (plataforma interna de aprendizagem)"
-          },
-          {
-            "tipo": "item",
-            "texto": "Day Off de aniversário."
-          },
-          {
-            "tipo": "item",
-            "texto": "Local: Shopping MetrópoleEscala: 5x2 (incluindo final de semana). - 6h diárias."
-          }
-        ]
-      }
-    ]
-  },
-  "12993549": {
-    "fonte": "html",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Como será o seu dia a dia"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "(spoiler: gerar muitos sorrisos faz parte do pacote)!"
-          },
-          {
-            "tipo": "item",
-            "texto": "A gente contará com você para as atividades operacionais do restaurante: preparar e montar os pedidos; atendimento ao cliente e, também, garantir que ambiente e equipamentos estejam sempre limpos. Confira detalhes!"
-          },
-          {
-            "tipo": "item",
-            "texto": "Atender aos clientes é uma das partes mais importantes do trabalho: é nossa prioridade gerar sorrisos! Você, como atendente, será responsável pelo atendimento nos nossos restaurantes, com atividades como gerar os pedidos e receber o pagamento, inclusive no nosso Drive-Tudo."
-          },
-          {
-            "tipo": "item",
-            "texto": "Preparar as delícias que saem da nossa cozinha: sanduíches, McFritas, bebidas e sobremesas, como a nossa famosa casquinha. 🍦"
-          },
-          {
-            "tipo": "item",
-            "texto": "Você será treinado para operar equipamentos apropriados e, também, sobre como manter nosso super padrão de qualidade, higiene, limpeza e segurança."
-          },
-          {
-            "tipo": "item",
-            "texto": "Limpar a e higienizar nossos equipamentos, pisos, cadeiras, mesas e instalações do restaurante e arredores, sempre de acordo com as orientações e manual de operação."
-          },
-          {
-            "tipo": "item",
-            "texto": "Participar de nossos programas de treinamento, integração e comunicação por meio de reuniões, webinares, sessões de participação e cursos técnicos. O objetivo é garantir que você esteja sempre atualizado tanto na parte técnica quanto operacional."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Ingrediente que não pode faltar 🍔"
-          },
-          {
-            "tipo": "item",
-            "texto": "Ensino médio cursando ou completo."
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Benefícios que deixam tudo ainda mais gostoso 😋"
-          },
-          {
-            "tipo": "item",
-            "texto": "Assistência Médica"
-          },
-          {
-            "tipo": "item",
-            "texto": "Assistência Odontológica;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vale transporte;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Refeição no local;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Gympass;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Seguro de vida;"
-          },
-          {
-            "tipo": "item",
-            "texto": "PPR - Participação nos lucros."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Pronto para uma experiência tão inesquecível quanto um Big Mac? Se inscreva! ⌨"
-          }
-        ]
-      }
-    ]
-  },
-  "12993515": {
-    "fonte": "texto",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Prestar assistência de enfermagem à gestante, parturiente, puérpera e recém-nascido, conforme protocolos institucionais e sob supervisão do enfermeiro."
-          },
-          {
-            "tipo": "item",
-            "texto": "Auxiliar a equipe médica e de enfermagem durante o trabalho de parto, parto e procedimentos obstétricos."
-          },
-          {
-            "tipo": "item",
-            "texto": "Preparar a sala de parto e organizar materiais, equipamentos e instrumentais necessários à assistência."
-          },
-          {
-            "tipo": "item",
-            "texto": "Realizar acolhimento, admissão e encaminhamento de pacientes ao Centro Obstétrico."
-          },
-          {
-            "tipo": "item",
-            "texto": "Aferir e monitorar sinais vitais, observando possíveis alterações no quadro clínico da paciente."
-          },
-          {
-            "tipo": "item",
-            "texto": "Realizar punção venosa, administração de medicamentos conforme prescrição e cuidados com acessos venosos."
-          },
-          {
-            "tipo": "item",
-            "texto": "Auxiliar na realização de exames e procedimentos obstétricos, incluindo cardiotocografia, conforme capacitação e protocolos institucionais."
-          },
-          {
-            "tipo": "item",
-            "texto": "Prestar assistência à paciente durante o pré-parto, parto e pós-parto imediato."
-          },
-          {
-            "tipo": "item",
-            "texto": "Auxiliar nos cuidados imediatos ao recém-nascido, em conjunto com a equipe responsável."
-          },
-          {
-            "tipo": "item",
-            "texto": "Realizar registros de enfermagem em prontuário, garantindo a continuidade da assistência."
-          },
-          {
-            "tipo": "item",
-            "texto": "Manter a organização, higienização e reposição de materiais e equipamentos do setor."
-          },
-          {
-            "tipo": "item",
-            "texto": "Cumprir as normas de biossegurança, segurança do paciente e prevenção de infecções relacionadas à assistência à saúde."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Curso Técnico de Enfermagem completo"
-          },
-          {
-            "tipo": "item",
-            "texto": "Registro ativo e regular no COREN"
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência anterior em ambiente hospitalar, preferencialmente em Centro Obstétrico ou Maternidade"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento em assistência de enfermagem à gestante, parturiente e puérpera"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento em rotinas de pré-parto, parto e pós-parto imediato"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vivência com monitoramento de sinais vitais e identificação de alterações clínicas"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento em administração de medicamentos, punção venosa e cuidados assistenciais"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conhecimento em protocolos de segurança do paciente e biossegurança"
-          },
-          {
-            "tipo": "item",
-            "texto": "Habilidade para trabalhar em equipe multiprofissional"
-          },
-          {
-            "tipo": "item",
-            "texto": "Boa comunicação, organização, responsabilidade e atenção aos detalhes"
-          },
-          {
-            "tipo": "item",
-            "texto": "Disponibilidade para atuar em escala hospitalar."
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Carga horária 180:00 06:00 12:00 13:00 18:00 (12x36) ﻿Unidade"
-          },
-          {
-            "tipo": "item",
-            "texto": "SP - HNC - HOSP NOTRE CARE ABC ﻿O que oferecemos?"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vale Alimentação"
-          },
-          {
-            "tipo": "item",
-            "texto": "Refeição no local"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vale Transporte"
-          },
-          {
-            "tipo": "item",
-            "texto": "Assistência Médica"
-          },
-          {
-            "tipo": "item",
-            "texto": "Assistência Odontológica"
-          },
-          {
-            "tipo": "item",
-            "texto": "Convênio com Farmácia"
-          },
-          {
-            "tipo": "item",
-            "texto": "Seguro de Vida"
-          },
-          {
-            "tipo": "item",
-            "texto": "Auxílio Creche"
-          },
-          {
-            "tipo": "item",
-            "texto": "Plano Totalpass"
-          },
-          {
-            "tipo": "item",
-            "texto": "Clube de Vantagens (Programa de descontos)"
-          }
-        ]
-      }
-    ]
-  },
-  "12993505": {
-    "fonte": "html",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Como será o seu dia a dia"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "(spoiler: gerar muitos sorrisos faz parte do pacote)!"
-          },
-          {
-            "tipo": "item",
-            "texto": "A gente contará com você para as atividades operacionais do restaurante: preparar e montar os pedidos; atendimento ao cliente e, também, garantir que ambiente e equipamentos estejam sempre limpos. Confira detalhes!"
-          },
-          {
-            "tipo": "item",
-            "texto": "Atender aos clientes é uma das partes mais importantes do trabalho: é nossa prioridade gerar sorrisos! Você, como atendente, será responsável pelo atendimento nos nossos restaurantes, com atividades como gerar os pedidos e receber o pagamento, inclusive no nosso Drive-Tudo."
-          },
-          {
-            "tipo": "item",
-            "texto": "Preparar as delícias que saem da nossa cozinha: sanduíches, McFritas, bebidas e sobremesas, como a nossa famosa casquinha. 🍦"
-          },
-          {
-            "tipo": "item",
-            "texto": "Você será treinado para operar equipamentos apropriados e, também, sobre como manter nosso super padrão de qualidade, higiene, limpeza e segurança."
-          },
-          {
-            "tipo": "item",
-            "texto": "Limpar a e higienizar nossos equipamentos, pisos, cadeiras, mesas e instalações do restaurante e arredores, sempre de acordo com as orientações e manual de operação."
-          },
-          {
-            "tipo": "item",
-            "texto": "Participar de nossos programas de treinamento, integração e comunicação por meio de reuniões, webinares, sessões de participação e cursos técnicos. O objetivo é garantir que você esteja sempre atualizado tanto na parte técnica quanto operacional."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Ingrediente que não pode faltar 🍔"
-          },
-          {
-            "tipo": "item",
-            "texto": "Ensino médio cursando ou completo."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "A gente vai amar muito se você... 😍"
-          },
-          {
-            "tipo": "item",
-            "texto": "Faz questão de tornar as coisas mais fáceis para as pessoas"
-          },
-          {
-            "tipo": "item",
-            "texto": "Adora gerar sorrisos 😀"
-          },
-          {
-            "tipo": "item",
-            "texto": "Ama contato pessoal e sempre busca oportunidades para interação 🗨"
-          },
-          {
-            "tipo": "item",
-            "texto": "Entende que as necessidades das pessoas são mais importantes do que qualquer tarefa"
-          },
-          {
-            "tipo": "item",
-            "texto": "É comprometido com o bom tratamento entre as pessoas e coloca o respeito acima de tudo"
-          },
-          {
-            "tipo": "item",
-            "texto": "Celebra as diferenças e acredita que cada cliente e cada experiência são únicos!"
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Benefícios que deixam tudo ainda mais gostoso 😋"
-          },
-          {
-            "tipo": "item",
-            "texto": "Assistência Médica"
-          },
-          {
-            "tipo": "item",
-            "texto": "Assistência Odontológica;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vale transporte;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Refeição no local;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Wellhub;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Seguro de vida;"
-          },
-          {
-            "tipo": "item",
-            "texto": "PPR - Participação nos resultados."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Pronto para uma experiência tão inesquecível quanto um Big Mac? Se inscreva! ⌨"
-          }
-        ]
-      }
-    ]
-  },
-  "12993490": {
-    "fonte": "html",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Como será o seu dia a dia"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "(spoiler: gerar muitos sorrisos faz parte do pacote)!"
-          },
-          {
-            "tipo": "item",
-            "texto": "A gente contará com você para as atividades operacionais do restaurante: preparar e montar os pedidos; atendimento ao cliente e, também, garantir que ambiente e equipamentos estejam sempre limpos. Confira detalhes!"
-          },
-          {
-            "tipo": "item",
-            "texto": "Atender aos clientes é uma das partes mais importantes do trabalho: é nossa prioridade gerar sorrisos! Você, como atendente, será responsável pelo atendimento nos nossos restaurantes, com atividades como gerar os pedidos e receber o pagamento, inclusive no nosso Drive-Tudo."
-          },
-          {
-            "tipo": "item",
-            "texto": "Preparar as delícias que saem da nossa cozinha: sanduíches, McFritas, bebidas e sobremesas, como a nossa famosa casquinha. 🍦"
-          },
-          {
-            "tipo": "item",
-            "texto": "Você será treinado para operar equipamentos apropriados e, também, sobre como manter nosso super padrão de qualidade, higiene, limpeza e segurança."
-          },
-          {
-            "tipo": "item",
-            "texto": "Limpar a e higienizar nossos equipamentos, pisos, cadeiras, mesas e instalações do restaurante e arredores, sempre de acordo com as orientações e manual de operação."
-          },
-          {
-            "tipo": "item",
-            "texto": "Participar de nossos programas de treinamento, integração e comunicação por meio de reuniões, webinares, sessões de participação e cursos técnicos. O objetivo é garantir que você esteja sempre atualizado tanto na parte técnica quanto operacional."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Ingrediente que não pode faltar 🍔"
-          },
-          {
-            "tipo": "item",
-            "texto": "Ensino médio cursando ou completo."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "A gente vai amar muito se você... 😍"
-          },
-          {
-            "tipo": "item",
-            "texto": "Faz questão de tornar as coisas mais fáceis para as pessoas"
-          },
-          {
-            "tipo": "item",
-            "texto": "Adora gerar sorrisos 😀"
-          },
-          {
-            "tipo": "item",
-            "texto": "Ama contato pessoal e sempre busca oportunidades para interação 🗨"
-          },
-          {
-            "tipo": "item",
-            "texto": "Entende que as necessidades das pessoas são mais importantes do que qualquer tarefa"
-          },
-          {
-            "tipo": "item",
-            "texto": "É comprometido com o bom tratamento entre as pessoas e coloca o respeito acima de tudo"
-          },
-          {
-            "tipo": "item",
-            "texto": "Celebra as diferenças e acredita que cada cliente e cada experiência são únicos!"
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Benefícios que deixam tudo ainda mais gostoso 😋"
-          },
-          {
-            "tipo": "item",
-            "texto": "Assistência Médica"
-          },
-          {
-            "tipo": "item",
-            "texto": "Assistência Odontológica;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vale transporte;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Refeição no local;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Wellhub;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Seguro de vida;"
-          },
-          {
-            "tipo": "item",
-            "texto": "PPR - Participação nos resultados."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Pronto para uma experiência tão inesquecível quanto um Big Mac? Se inscreva! ⌨"
-          }
-        ]
-      }
-    ]
-  },
-  "12993489": {
-    "fonte": "html",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Como será o seu dia a dia"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "(spoiler: gerar muitos sorrisos faz parte do pacote)!"
-          },
-          {
-            "tipo": "item",
-            "texto": "A gente contará com você para as atividades operacionais do restaurante: preparar e montar os pedidos; atendimento ao cliente e, também, garantir que ambiente e equipamentos estejam sempre limpos. Confira detalhes!"
-          },
-          {
-            "tipo": "item",
-            "texto": "Atender aos clientes é uma das partes mais importantes do trabalho: é nossa prioridade gerar sorrisos! Você, como atendente, será responsável pelo atendimento nos nossos restaurantes, com atividades como gerar os pedidos e receber o pagamento, inclusive no nosso Drive-Tudo."
-          },
-          {
-            "tipo": "item",
-            "texto": "Preparar as delícias que saem da nossa cozinha: sanduíches, McFritas, bebidas e sobremesas, como a nossa famosa casquinha. 🍦"
-          },
-          {
-            "tipo": "item",
-            "texto": "Você será treinado para operar equipamentos apropriados e, também, sobre como manter nosso super padrão de qualidade, higiene, limpeza e segurança."
-          },
-          {
-            "tipo": "item",
-            "texto": "Limpar a e higienizar nossos equipamentos, pisos, cadeiras, mesas e instalações do restaurante e arredores, sempre de acordo com as orientações e manual de operação."
-          },
-          {
-            "tipo": "item",
-            "texto": "Participar de nossos programas de treinamento, integração e comunicação por meio de reuniões, webinares, sessões de participação e cursos técnicos. O objetivo é garantir que você esteja sempre atualizado tanto na parte técnica quanto operacional."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Ingrediente que não pode faltar 🍔"
-          },
-          {
-            "tipo": "item",
-            "texto": "Ensino médio cursando ou completo."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "A gente vai amar muito se você... 😍"
-          },
-          {
-            "tipo": "item",
-            "texto": "Faz questão de tornar as coisas mais fáceis para as pessoas"
-          },
-          {
-            "tipo": "item",
-            "texto": "Adora gerar sorrisos 😀"
-          },
-          {
-            "tipo": "item",
-            "texto": "Ama contato pessoal e sempre busca oportunidades para interação 🗨"
-          },
-          {
-            "tipo": "item",
-            "texto": "Entende que as necessidades das pessoas são mais importantes do que qualquer tarefa"
-          },
-          {
-            "tipo": "item",
-            "texto": "É comprometido com o bom tratamento entre as pessoas e coloca o respeito acima de tudo"
-          },
-          {
-            "tipo": "item",
-            "texto": "Celebra as diferenças e acredita que cada cliente e cada experiência são únicos!"
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Benefícios que deixam tudo ainda mais gostoso 😋"
-          },
-          {
-            "tipo": "item",
-            "texto": "Assistência Médica"
-          },
-          {
-            "tipo": "item",
-            "texto": "Assistência Odontológica;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vale transporte;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Refeição no local;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Wellhub;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Seguro de vida;"
-          },
-          {
-            "tipo": "item",
-            "texto": "PPR - Participação nos resultados."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Pronto para uma experiência tão inesquecível quanto um Big Mac? Se inscreva! ⌨"
-          }
-        ]
-      }
-    ]
-  },
-  "12993488": {
-    "fonte": "html",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Como será o seu dia a dia"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "(spoiler: gerar muitos sorrisos faz parte do pacote)!"
-          },
-          {
-            "tipo": "item",
-            "texto": "A gente"
-          },
-          {
-            "tipo": "texto",
-            "texto": "contará com você para as atividades de atendimento aos clientes do"
-          },
-          {
-            "tipo": "texto",
-            "texto": "restaurante. Confira detalhes!"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conferir"
-          },
-          {
-            "tipo": "texto",
-            "texto": "o cardápio, brindes, sistema de som e ar-condicionado, garantindo que o"
-          },
-          {
-            "tipo": "texto",
-            "texto": "salão esteja organizado;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Realizar"
-          },
-          {
-            "tipo": "texto",
-            "texto": "pesquisas rápidas com os clientes;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Buscar"
-          },
-          {
-            "tipo": "texto",
-            "texto": "sempre a satisfação dos clientes se antecipando as suas necessidades;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Suporte"
-          },
-          {
-            "tipo": "texto",
-            "texto": "aos clientes na utilização dos totens de atendimento;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Auxiliar"
-          },
-          {
-            "tipo": "texto",
-            "texto": "o cliente na experiência Digital, garantindo sugestões do cardápio e"
-          },
-          {
-            "tipo": "texto",
-            "texto": "vendas adicionais, através dos totens, Peça e Retire, Pós Venda e McCafé;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Garantir"
-          },
-          {
-            "tipo": "texto",
-            "texto": "a satisfação da experiência familiar."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Ingrediente que não pode faltar 🍔"
-          },
-          {
-            "tipo": "item",
-            "texto": "Ensino médio cursando ou completo."
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Benefícios que deixam tudo ainda mais gostoso 😋"
-          },
-          {
-            "tipo": "item",
-            "texto": "Assistência Médica"
-          },
-          {
-            "tipo": "item",
-            "texto": "Assistência Odontológica;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vale transporte;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Refeição no local;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Gympass;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Seguro de vida;"
-          },
-          {
-            "tipo": "item",
-            "texto": "PPR - Participação nos lucros."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Pronto para uma experiência tão inesquecível quanto um Big Mac? Se inscreva! ⌨"
-          }
-        ]
-      }
-    ]
-  },
-  "12993487": {
-    "fonte": "html",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Como será o seu dia a dia"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "(spoiler: gerar muitos sorrisos faz parte do pacote)!"
-          },
-          {
-            "tipo": "item",
-            "texto": "A gente"
-          },
-          {
-            "tipo": "texto",
-            "texto": "contará com você para as atividades de atendimento aos clientes do"
-          },
-          {
-            "tipo": "texto",
-            "texto": "restaurante. Confira detalhes!"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conferir"
-          },
-          {
-            "tipo": "texto",
-            "texto": "o cardápio, brindes, sistema de som e ar-condicionado, garantindo que o"
-          },
-          {
-            "tipo": "texto",
-            "texto": "salão esteja organizado;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Realizar"
-          },
-          {
-            "tipo": "texto",
-            "texto": "pesquisas rápidas com os clientes;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Buscar"
-          },
-          {
-            "tipo": "texto",
-            "texto": "sempre a satisfação dos clientes se antecipando as suas necessidades;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Suporte"
-          },
-          {
-            "tipo": "texto",
-            "texto": "aos clientes na utilização dos totens de atendimento;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Auxiliar"
-          },
-          {
-            "tipo": "texto",
-            "texto": "o cliente na experiência Digital, garantindo sugestões do cardápio e"
-          },
-          {
-            "tipo": "texto",
-            "texto": "vendas adicionais, através dos totens, Peça e Retire, Pós Venda e McCafé;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Garantir"
-          },
-          {
-            "tipo": "texto",
-            "texto": "a satisfação da experiência familiar."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Ingrediente que não pode faltar 🍔"
-          },
-          {
-            "tipo": "item",
-            "texto": "Ensino médio cursando ou completo."
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Benefícios que deixam tudo ainda mais gostoso 😋"
-          },
-          {
-            "tipo": "item",
-            "texto": "Assistência Médica"
-          },
-          {
-            "tipo": "item",
-            "texto": "Assistência Odontológica;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vale transporte;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Refeição no local;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Gympass;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Seguro de vida;"
-          },
-          {
-            "tipo": "item",
-            "texto": "PPR - Participação nos lucros."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Pronto para uma experiência tão inesquecível quanto um Big Mac? Se inscreva! ⌨"
-          }
-        ]
-      }
-    ]
-  },
-  "12993449": {
-    "fonte": "html",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Como será o seu dia a dia"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "(spoiler: gerar muitos sorrisos faz parte do pacote)!"
-          },
-          {
-            "tipo": "item",
-            "texto": "Prestar atendimento aos clientes nos pontos de vendas;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Preparar sanduíches, bebidas e sobremesas, dentro de padrões de qualidade, higiene, limpeza e segurança pré-definidas;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Realizar a limpeza e higienização das estações de trabalho, pisos, cadeiras, mesas e instalações do restaurante, de acordo com orientações recebidas e manual de operação."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Ingrediente que não pode faltar 🍔"
-          },
-          {
-            "tipo": "item",
-            "texto": "Ensino médio completo ou cursando."
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "A gente vai amar muito se você... 😍"
-          },
-          {
-            "tipo": "item",
-            "texto": "Faz questão de tornar as coisas mais fáceis para as pessoas"
-          },
-          {
-            "tipo": "item",
-            "texto": "Adora gerar sorrisos 😀"
-          },
-          {
-            "tipo": "item",
-            "texto": "Ama contato pessoal e sempre busca oportunidades para interação 🗨"
-          },
-          {
-            "tipo": "item",
-            "texto": "Entende que as necessidades das pessoas são mais importantes do que qualquer tarefa"
-          },
-          {
-            "tipo": "item",
-            "texto": "É comprometido com o bom tratamento entre as pessoas e coloca o respeito acima de tudo"
-          },
-          {
-            "tipo": "item",
-            "texto": "Celebra as diferenças e acredita que cada cliente e cada experiência são únicos!"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Benefícios que deixam tudo ainda mais gostoso 😋"
-          },
-          {
-            "tipo": "item",
-            "texto": "Assistência Médica"
-          },
-          {
-            "tipo": "item",
-            "texto": "Assistência Odontológica;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vale transporte;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Refeição no local;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Gympass;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Seguro de vida."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Pronto para uma experiência tão inesquecível quanto um Big Mac? Se inscreva! ⌨"
-          }
-        ]
-      }
-    ]
-  },
-  "12993447": {
-    "fonte": "html",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Como será o seu dia a dia"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "(spoiler: gerar muitos sorrisos faz parte do pacote)!"
-          },
-          {
-            "tipo": "item",
-            "texto": "A gente contará com você para as atividades operacionais do restaurante: preparar e montar os pedidos; atendimento ao cliente e, também, garantir que ambiente e equipamentos estejam sempre limpos. Confira detalhes!"
-          },
-          {
-            "tipo": "item",
-            "texto": "Atender aos clientes é uma das partes mais importantes do trabalho: é nossa prioridade gerar sorrisos! Você, como atendente, será responsável pelo atendimento nos nossos restaurantes, com atividades como gerar os pedidos e receber o pagamento, inclusive no nosso Drive-Tudo."
-          },
-          {
-            "tipo": "item",
-            "texto": "Preparar as delícias que saem da nossa cozinha: sanduíches, McFritas, bebidas e sobremesas, como a nossa famosa casquinha. 🍦"
-          },
-          {
-            "tipo": "item",
-            "texto": "Você será treinado para operar equipamentos apropriados e, também, sobre como manter nosso super padrão de qualidade, higiene, limpeza e segurança."
-          },
-          {
-            "tipo": "item",
-            "texto": "Limpar a e higienizar nossos equipamentos, pisos, cadeiras, mesas e instalações do restaurante e arredores, sempre de acordo com as orientações e manual de operação."
-          },
-          {
-            "tipo": "item",
-            "texto": "Participar de nossos programas de treinamento, integração e comunicação por meio de reuniões, webinares, sessões de participação e cursos técnicos. O objetivo é garantir que você esteja sempre atualizado tanto na parte técnica quanto operacional."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Ingrediente que não pode faltar 🍔"
-          },
-          {
-            "tipo": "item",
-            "texto": "Ensino médio cursando ou completo."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "A gente vai amar muito se você... 😍"
-          },
-          {
-            "tipo": "item",
-            "texto": "Faz questão de tornar as coisas mais fáceis para as pessoas"
-          },
-          {
-            "tipo": "item",
-            "texto": "Adora gerar sorrisos 😀"
-          },
-          {
-            "tipo": "item",
-            "texto": "Ama contato pessoal e sempre busca oportunidades para interação 🗨"
-          },
-          {
-            "tipo": "item",
-            "texto": "Entende que as necessidades das pessoas são mais importantes do que qualquer tarefa"
-          },
-          {
-            "tipo": "item",
-            "texto": "É comprometido com o bom tratamento entre as pessoas e coloca o respeito acima de tudo"
-          },
-          {
-            "tipo": "item",
-            "texto": "Celebra as diferenças e acredita que cada cliente e cada experiência são únicos!"
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Benefícios que deixam tudo ainda mais gostoso 😋"
-          },
-          {
-            "tipo": "item",
-            "texto": "Assistência Médica"
-          },
-          {
-            "tipo": "item",
-            "texto": "Assistência Odontológica;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vale transporte;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Refeição no local;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Wellhub;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Seguro de vida;"
-          },
-          {
-            "tipo": "item",
-            "texto": "PPR - Participação nos resultados."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Pronto para uma experiência tão inesquecível quanto um Big Mac? Se inscreva! ⌨"
-          }
-        ]
-      }
-    ]
-  },
-  "12993433": {
-    "fonte": "html",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Como será o seu dia a dia"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "(spoiler: gerar muitos sorrisos faz parte do pacote)!"
-          },
-          {
-            "tipo": "item",
-            "texto": "A gente contará com você para as atividades operacionais do restaurante: preparar e montar os pedidos; atendimento ao cliente e, também, garantir que ambiente e equipamentos estejam sempre limpos. Confira detalhes!"
-          },
-          {
-            "tipo": "item",
-            "texto": "Atender aos clientes é uma das partes mais importantes do trabalho: é nossa prioridade gerar sorrisos! Você, como atendente, será responsável pelo atendimento nos nossos restaurantes, com atividades como gerar os pedidos e receber o pagamento, inclusive no nosso Drive-Tudo."
-          },
-          {
-            "tipo": "item",
-            "texto": "Preparar as delícias que saem da nossa cozinha: sanduíches, McFritas, bebidas e sobremesas, como a nossa famosa casquinha. 🍦"
-          },
-          {
-            "tipo": "item",
-            "texto": "Você será treinado para operar equipamentos apropriados e, também, sobre como manter nosso super padrão de qualidade, higiene, limpeza e segurança."
-          },
-          {
-            "tipo": "item",
-            "texto": "Limpar a e higienizar nossos equipamentos, pisos, cadeiras, mesas e instalações do restaurante e arredores, sempre de acordo com as orientações e manual de operação."
-          },
-          {
-            "tipo": "item",
-            "texto": "Participar de nossos programas de treinamento, integração e comunicação por meio de reuniões, webinares, sessões de participação e cursos técnicos. O objetivo é garantir que você esteja sempre atualizado tanto na parte técnica quanto operacional."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Ingrediente que não pode faltar 🍔"
-          },
-          {
-            "tipo": "item",
-            "texto": "Ensino médio cursando ou completo."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "A gente vai amar muito se você... 😍"
-          },
-          {
-            "tipo": "item",
-            "texto": "Faz questão de tornar as coisas mais fáceis para as pessoas"
-          },
-          {
-            "tipo": "item",
-            "texto": "Adora gerar sorrisos 😀"
-          },
-          {
-            "tipo": "item",
-            "texto": "Ama contato pessoal e sempre busca oportunidades para interação 🗨"
-          },
-          {
-            "tipo": "item",
-            "texto": "Entende que as necessidades das pessoas são mais importantes do que qualquer tarefa"
-          },
-          {
-            "tipo": "item",
-            "texto": "É comprometido com o bom tratamento entre as pessoas e coloca o respeito acima de tudo"
-          },
-          {
-            "tipo": "item",
-            "texto": "Celebra as diferenças e acredita que cada cliente e cada experiência são únicos!"
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Benefícios que deixam tudo ainda mais gostoso 😋"
-          },
-          {
-            "tipo": "item",
-            "texto": "Assistência Médica"
-          },
-          {
-            "tipo": "item",
-            "texto": "Assistência Odontológica;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vale transporte;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Refeição no local;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Wellhub;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Seguro de vida;"
-          },
-          {
-            "tipo": "item",
-            "texto": "PPR - Participação nos resultados."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Pronto para uma experiência tão inesquecível quanto um Big Mac? Se inscreva! ⌨"
-          }
-        ]
-      }
-    ]
-  },
-  "12993432": {
-    "fonte": "html",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Como será o seu dia a dia"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "(spoiler: gerar muitos sorrisos faz parte do pacote)!"
-          },
-          {
-            "tipo": "item",
-            "texto": "A gente contará com você para as atividades operacionais do restaurante: preparar e montar os pedidos; atendimento ao cliente e, também, garantir que ambiente e equipamentos estejam sempre limpos. Confira detalhes!"
-          },
-          {
-            "tipo": "item",
-            "texto": "Atender aos clientes é uma das partes mais importantes do trabalho: é nossa prioridade gerar sorrisos! Você, como atendente, será responsável pelo atendimento nos nossos restaurantes, com atividades como gerar os pedidos e receber o pagamento, inclusive no nosso Drive-Tudo."
-          },
-          {
-            "tipo": "item",
-            "texto": "Preparar as delícias que saem da nossa cozinha: sanduíches, McFritas, bebidas e sobremesas, como a nossa famosa casquinha. 🍦"
-          },
-          {
-            "tipo": "item",
-            "texto": "Você será treinado para operar equipamentos apropriados e, também, sobre como manter nosso super padrão de qualidade, higiene, limpeza e segurança."
-          },
-          {
-            "tipo": "item",
-            "texto": "Limpar a e higienizar nossos equipamentos, pisos, cadeiras, mesas e instalações do restaurante e arredores, sempre de acordo com as orientações e manual de operação."
-          },
-          {
-            "tipo": "item",
-            "texto": "Participar de nossos programas de treinamento, integração e comunicação por meio de reuniões, webinares, sessões de participação e cursos técnicos. O objetivo é garantir que você esteja sempre atualizado tanto na parte técnica quanto operacional."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Ingrediente que não pode faltar 🍔"
-          },
-          {
-            "tipo": "item",
-            "texto": "Ensino médio cursando ou completo."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "A gente vai amar muito se você... 😍"
-          },
-          {
-            "tipo": "item",
-            "texto": "Faz questão de tornar as coisas mais fáceis para as pessoas"
-          },
-          {
-            "tipo": "item",
-            "texto": "Adora gerar sorrisos 😀"
-          },
-          {
-            "tipo": "item",
-            "texto": "Ama contato pessoal e sempre busca oportunidades para interação 🗨"
-          },
-          {
-            "tipo": "item",
-            "texto": "Entende que as necessidades das pessoas são mais importantes do que qualquer tarefa"
-          },
-          {
-            "tipo": "item",
-            "texto": "É comprometido com o bom tratamento entre as pessoas e coloca o respeito acima de tudo"
-          },
-          {
-            "tipo": "item",
-            "texto": "Celebra as diferenças e acredita que cada cliente e cada experiência são únicos!"
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Benefícios que deixam tudo ainda mais gostoso 😋"
-          },
-          {
-            "tipo": "item",
-            "texto": "Assistência Médica"
-          },
-          {
-            "tipo": "item",
-            "texto": "Assistência Odontológica;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vale transporte;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Refeição no local;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Wellhub;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Seguro de vida;"
-          },
-          {
-            "tipo": "item",
-            "texto": "PPR - Participação nos resultados."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Pronto para uma experiência tão inesquecível quanto um Big Mac? Se inscreva! ⌨"
-          }
-        ]
-      }
-    ]
-  },
-  "12993431": {
-    "fonte": "html",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Como será o seu dia a dia"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "(spoiler: gerar muitos sorrisos faz parte do pacote)!"
-          },
-          {
-            "tipo": "item",
-            "texto": "A gente contará com você para as atividades operacionais do restaurante: preparar e montar os pedidos; atendimento ao cliente e, também, garantir que ambiente e equipamentos estejam sempre limpos. Confira detalhes!"
-          },
-          {
-            "tipo": "item",
-            "texto": "Atender aos clientes é uma das partes mais importantes do trabalho: é nossa prioridade gerar sorrisos! Você, como atendente, será responsável pelo atendimento nos nossos restaurantes, com atividades como gerar os pedidos e receber o pagamento, inclusive no nosso Drive-Tudo."
-          },
-          {
-            "tipo": "item",
-            "texto": "Preparar as delícias que saem da nossa cozinha: sanduíches, McFritas, bebidas e sobremesas, como a nossa famosa casquinha. 🍦"
-          },
-          {
-            "tipo": "item",
-            "texto": "Você será treinado para operar equipamentos apropriados e, também, sobre como manter nosso super padrão de qualidade, higiene, limpeza e segurança."
-          },
-          {
-            "tipo": "item",
-            "texto": "Limpar a e higienizar nossos equipamentos, pisos, cadeiras, mesas e instalações do restaurante e arredores, sempre de acordo com as orientações e manual de operação."
-          },
-          {
-            "tipo": "item",
-            "texto": "Participar de nossos programas de treinamento, integração e comunicação por meio de reuniões, webinares, sessões de participação e cursos técnicos. O objetivo é garantir que você esteja sempre atualizado tanto na parte técnica quanto operacional."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Ingrediente que não pode faltar 🍔"
-          },
-          {
-            "tipo": "item",
-            "texto": "Ensino médio cursando ou completo."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "A gente vai amar muito se você... 😍"
-          },
-          {
-            "tipo": "item",
-            "texto": "Faz questão de tornar as coisas mais fáceis para as pessoas"
-          },
-          {
-            "tipo": "item",
-            "texto": "Adora gerar sorrisos 😀"
-          },
-          {
-            "tipo": "item",
-            "texto": "Ama contato pessoal e sempre busca oportunidades para interação 🗨"
-          },
-          {
-            "tipo": "item",
-            "texto": "Entende que as necessidades das pessoas são mais importantes do que qualquer tarefa"
-          },
-          {
-            "tipo": "item",
-            "texto": "É comprometido com o bom tratamento entre as pessoas e coloca o respeito acima de tudo"
-          },
-          {
-            "tipo": "item",
-            "texto": "Celebra as diferenças e acredita que cada cliente e cada experiência são únicos!"
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Benefícios que deixam tudo ainda mais gostoso 😋"
-          },
-          {
-            "tipo": "item",
-            "texto": "Assistência Médica"
-          },
-          {
-            "tipo": "item",
-            "texto": "Assistência Odontológica;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vale transporte;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Refeição no local;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Wellhub;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Seguro de vida;"
-          },
-          {
-            "tipo": "item",
-            "texto": "PPR - Participação nos resultados."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Pronto para uma experiência tão inesquecível quanto um Big Mac? Se inscreva! ⌨"
-          }
-        ]
-      }
-    ]
-  },
-  "12993428": {
-    "fonte": "html",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Como será o seu dia a dia"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "(spoiler: gerar muitos sorrisos faz parte do pacote)!"
-          },
-          {
-            "tipo": "item",
-            "texto": "A gente contará com você para as atividades operacionais do restaurante: preparar e montar os pedidos; atendimento ao cliente e, também, garantir que ambiente e equipamentos estejam sempre limpos. Confira detalhes!"
-          },
-          {
-            "tipo": "item",
-            "texto": "Atender aos clientes é uma das partes mais importantes do trabalho: é nossa prioridade gerar sorrisos! Você, como atendente, será responsável pelo atendimento nos nossos restaurantes, com atividades como gerar os pedidos e receber o pagamento, inclusive no nosso Drive-Tudo."
-          },
-          {
-            "tipo": "item",
-            "texto": "Preparar as delícias que saem da nossa cozinha: sanduíches, McFritas, bebidas e sobremesas, como a nossa famosa casquinha. 🍦"
-          },
-          {
-            "tipo": "item",
-            "texto": "Você será treinado para operar equipamentos apropriados e, também, sobre como manter nosso super padrão de qualidade, higiene, limpeza e segurança."
-          },
-          {
-            "tipo": "item",
-            "texto": "Limpar a e higienizar nossos equipamentos, pisos, cadeiras, mesas e instalações do restaurante e arredores, sempre de acordo com as orientações e manual de operação."
-          },
-          {
-            "tipo": "item",
-            "texto": "Participar de nossos programas de treinamento, integração e comunicação por meio de reuniões, webinares, sessões de participação e cursos técnicos. O objetivo é garantir que você esteja sempre atualizado tanto na parte técnica quanto operacional."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Ingrediente que não pode faltar 🍔"
-          },
-          {
-            "tipo": "item",
-            "texto": "Ensino médio cursando ou completo."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "A gente vai amar muito se você... 😍"
-          },
-          {
-            "tipo": "item",
-            "texto": "Faz questão de tornar as coisas mais fáceis para as pessoas"
-          },
-          {
-            "tipo": "item",
-            "texto": "Adora gerar sorrisos 😀"
-          },
-          {
-            "tipo": "item",
-            "texto": "Ama contato pessoal e sempre busca oportunidades para interação 🗨"
-          },
-          {
-            "tipo": "item",
-            "texto": "Entende que as necessidades das pessoas são mais importantes do que qualquer tarefa"
-          },
-          {
-            "tipo": "item",
-            "texto": "É comprometido com o bom tratamento entre as pessoas e coloca o respeito acima de tudo"
-          },
-          {
-            "tipo": "item",
-            "texto": "Celebra as diferenças e acredita que cada cliente e cada experiência são únicos!"
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Benefícios que deixam tudo ainda mais gostoso 😋"
-          },
-          {
-            "tipo": "item",
-            "texto": "Assistência Médica"
-          },
-          {
-            "tipo": "item",
-            "texto": "Assistência Odontológica;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vale transporte;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Refeição no local;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Wellhub;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Seguro de vida;"
-          },
-          {
-            "tipo": "item",
-            "texto": "PPR - Participação nos resultados."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Pronto para uma experiência tão inesquecível quanto um Big Mac? Se inscreva! ⌨"
-          }
-        ]
-      }
-    ]
-  },
-  "12993424": {
-    "fonte": "html",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Como será o seu dia a dia"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "(spoiler: gerar muitos sorrisos faz parte do pacote)!"
-          },
-          {
-            "tipo": "item",
-            "texto": "A gente contará com você para as atividades operacionais do restaurante: preparar e montar os pedidos; atendimento ao cliente e, também, garantir que ambiente e equipamentos estejam sempre limpos. Confira detalhes!"
-          },
-          {
-            "tipo": "item",
-            "texto": "Atender aos clientes é uma das partes mais importantes do trabalho: é nossa prioridade gerar sorrisos! Você, como atendente, será responsável pelo atendimento nos nossos restaurantes, com atividades como gerar os pedidos e receber o pagamento, inclusive no nosso Drive-Tudo."
-          },
-          {
-            "tipo": "item",
-            "texto": "Preparar as delícias que saem da nossa cozinha: sanduíches, McFritas, bebidas e sobremesas, como a nossa famosa casquinha. 🍦"
-          },
-          {
-            "tipo": "item",
-            "texto": "Você será treinado para operar equipamentos apropriados e, também, sobre como manter nosso super padrão de qualidade, higiene, limpeza e segurança."
-          },
-          {
-            "tipo": "item",
-            "texto": "Limpar a e higienizar nossos equipamentos, pisos, cadeiras, mesas e instalações do restaurante e arredores, sempre de acordo com as orientações e manual de operação."
-          },
-          {
-            "tipo": "item",
-            "texto": "Participar de nossos programas de treinamento, integração e comunicação por meio de reuniões, webinares, sessões de participação e cursos técnicos. O objetivo é garantir que você esteja sempre atualizado tanto na parte técnica quanto operacional."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Ingrediente que não pode faltar 🍔"
-          },
-          {
-            "tipo": "item",
-            "texto": "Ensino médio cursando ou completo."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "A gente vai amar muito se você... 😍"
-          },
-          {
-            "tipo": "item",
-            "texto": "Faz questão de tornar as coisas mais fáceis para as pessoas"
-          },
-          {
-            "tipo": "item",
-            "texto": "Adora gerar sorrisos 😀"
-          },
-          {
-            "tipo": "item",
-            "texto": "Ama contato pessoal e sempre busca oportunidades para interação 🗨"
-          },
-          {
-            "tipo": "item",
-            "texto": "Entende que as necessidades das pessoas são mais importantes do que qualquer tarefa"
-          },
-          {
-            "tipo": "item",
-            "texto": "É comprometido com o bom tratamento entre as pessoas e coloca o respeito acima de tudo"
-          },
-          {
-            "tipo": "item",
-            "texto": "Celebra as diferenças e acredita que cada cliente e cada experiência são únicos!"
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Benefícios que deixam tudo ainda mais gostoso 😋"
-          },
-          {
-            "tipo": "item",
-            "texto": "Assistência Médica"
-          },
-          {
-            "tipo": "item",
-            "texto": "Assistência Odontológica;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vale transporte;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Refeição no local;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Wellhub;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Seguro de vida;"
-          },
-          {
-            "tipo": "item",
-            "texto": "PPR - Participação nos resultados."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Pronto para uma experiência tão inesquecível quanto um Big Mac? Se inscreva! ⌨"
-          }
-        ]
-      }
-    ]
-  },
-  "12993414": {
-    "fonte": "texto",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Atuar na rotina da posição de ANALISTA DESENVOLVEDOR BACK III com foco em resultado e qualidade Acompanhar indicadores, prioridades e execução da área Garantir alinhamento com a liderança e com os objetivos da unidade Apoiar a organização do trabalho, o atendimento e a experiência interna/externaRequisitos e qualificações- Experiência prévia compatível com a função de ANALISTA DESENVOLVEDOR BACK III Boa comunicação, organização e orientação a resultados Capacidade de trabalho em equipe e senso de prioridade Disponibilidade para atuar no modelo e localidade informadosInformações adicionais- Assistência Médica Assistência Odontológica Vale Refeição/Alimentação Vale Transporte TotalPass Estacionamento Convênio Farmácia Desconto em produtos Aramis Cinemark Terapia (Avatar da Saúde) Paternidade estendida"
-          }
-        ]
-      }
-    ]
-  },
-  "1000020803": {
-    "fonte": "html",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "texto",
-            "texto": "Entrar em contato por telefone ou WhatsApp poucos minutos após a chegada de cada lead. Entender como o restaurante funciona e quais são as necessidades de quem decide a compra. Apresentar o sistema em chamadas de vídeo, conectando os recursos às necessidades identificadas. Ajudar a pessoa responsável pelo restaurante a cadastrar o cardápio. Acompanhar a implantação e a jornada do cliente até a primeira venda pelo sistema. Retomar o contato com leads que deixaram de responder e combinar próximos passos. Registrar conversas e manter organizadas as informações e oportunidades em andamento."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "texto",
-            "texto": "Experiência com vendas por telefone e WhatsApp. Boa comunicação falada e escrita. Organização para conduzir várias conversas ao mesmo tempo sem deixar ninguém sem resposta. Hábito de escutar antes de explicar e de encerrar cada conversa com um próximo passo combinado. Computador, internet estável e um lugar tranquilo para fazer ligações."
-          }
-        ]
-      },
-      {
-        "titulo": "DIFERENCIAIS",
-        "blocos": [
-          {
-            "tipo": "texto",
-            "texto": "Já ter vendido para bares ou restaurantes (sistema, bebida, insumo, maquininha). Já ter trabalhado em restaurante. Experiência com venda de software por assinatura."
-          }
-        ]
-      },
-      {
-        "titulo": "MODELO DE TRABALHO E REMUNERAÇÃO",
-        "blocos": [
-          {
-            "tipo": "texto",
-            "texto": "Trabalho 100% remoto, de qualquer cidade do Brasil. Contratação no modelo PJ. Valor fixo mensal entre R$ 2.000 e R$ 3.500, conforme a experiência. Comissão sem teto, paga mensalmente: 100% da primeira mensalidade de cada restaurante que se tornar cliente pagante, mais 50% de uma mensalidade se o cliente continuar pagando no terceiro mês."
-          }
-        ]
-      },
-      {
-        "titulo": "PROCESSO SELETIVO",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Análise da candidatura."
-          },
-          {
-            "tipo": "item",
-            "texto": "Um caso curto para responder por áudio, como se fosse um atendimento de verdade."
-          },
-          {
-            "tipo": "item",
-            "texto": "Conversa de 30 minutos com o fundador."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "REQUISITOS TÉCNICOS"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Experiência com vendas por telefone e WhatsApp. Boa comunicação oral e escrita. Organização para acompanhar várias conversas e oportunidades ao mesmo tempo, registrando os contatos. Computador e conexão própria com a internet para o trabalho remoto. Capacidade de conduzir apresentações por chamada de vídeo e acompanhar clientes durante a configuração inicial."
-          }
-        ]
-      },
-      {
-        "titulo": "HABILIDADES COMPORTAMENTAIS",
-        "blocos": [
-          {
-            "tipo": "texto",
-            "texto": "Escuta ativa para entender a operação e as necessidades de cada restaurante antes de apresentar o sistema. Clareza, cordialidade e persistência no atendimento e nos retornos. Compromisso em encerrar cada conversa com um próximo passo combinado. Autonomia e disciplina para organizar a rotina de trabalho remoto."
-          }
-        ]
-      },
-      {
-        "titulo": "DIFERENCIAIS",
-        "blocos": [
-          {
-            "tipo": "texto",
-            "texto": "Experiência vendendo para bares ou restaurantes, como sistemas, bebidas, insumos ou maquininhas. Experiência de trabalho em restaurante. Experiência com venda de software por assinatura."
-          },
-          {
-            "tipo": "texto",
-            "texto": "Trabalho 100% remoto Comissão sem teto, paga todo mês Bônus por cliente que continua pagando no terceiro mês Trabalho direto com o fundador Possibilidade de crescer junto com a formação do time comercial"
-          }
-        ]
-      }
-    ]
-  },
-  "12993622": {
-    "fonte": "html",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Como será o seu dia a dia"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "(spoiler: gerar muitos sorrisos faz parte do pacote)!"
-          },
-          {
-            "tipo": "item",
-            "texto": "A gente contará com você para as atividades operacionais do restaurante: preparar e montar os pedidos; atendimento ao cliente e, também, garantir que ambiente e equipamentos estejam sempre limpos. Confira detalhes!"
-          },
-          {
-            "tipo": "item",
-            "texto": "Atender aos clientes é uma das partes mais importantes do trabalho: é nossa prioridade gerar sorrisos! Você, como atendente, será responsável pelo atendimento nos nossos restaurantes, com atividades como gerar os pedidos e receber o pagamento, inclusive no nosso Drive-Tudo."
-          },
-          {
-            "tipo": "item",
-            "texto": "Preparar as delícias que saem da nossa cozinha: sanduíches, McFritas, bebidas e sobremesas, como a nossa famosa casquinha. 🍦"
-          },
-          {
-            "tipo": "item",
-            "texto": "Você será treinado para operar equipamentos apropriados e, também, sobre como manter nosso super padrão de qualidade, higiene, limpeza e segurança."
-          },
-          {
-            "tipo": "item",
-            "texto": "Limpar a e higienizar nossos equipamentos, pisos, cadeiras, mesas e instalações do restaurante e arredores, sempre de acordo com as orientações e manual de operação."
-          },
-          {
-            "tipo": "item",
-            "texto": "Participar de nossos programas de treinamento, integração e comunicação por meio de reuniões, webinares, sessões de participação e cursos técnicos. O objetivo é garantir que você esteja sempre atualizado tanto na parte técnica quanto operacional."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Ingrediente que não pode faltar 🍔"
-          },
-          {
-            "tipo": "item",
-            "texto": "Ensino médio cursando ou completo."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "A gente vai amar muito se você... 😍"
-          },
-          {
-            "tipo": "item",
-            "texto": "Faz questão de tornar as coisas mais fáceis para as pessoas"
-          },
-          {
-            "tipo": "item",
-            "texto": "Adora gerar sorrisos 😀"
-          },
-          {
-            "tipo": "item",
-            "texto": "Ama contato pessoal e sempre busca oportunidades para interação 🗨"
-          },
-          {
-            "tipo": "item",
-            "texto": "Entende que as necessidades das pessoas são mais importantes do que qualquer tarefa"
-          },
-          {
-            "tipo": "item",
-            "texto": "É comprometido com o bom tratamento entre as pessoas e coloca o respeito acima de tudo"
-          },
-          {
-            "tipo": "item",
-            "texto": "Celebra as diferenças e acredita que cada cliente e cada experiência são únicos!"
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Benefícios que deixam tudo ainda mais gostoso 😋"
-          },
-          {
-            "tipo": "item",
-            "texto": "Assistência Médica"
-          },
-          {
-            "tipo": "item",
-            "texto": "Assistência Odontológica;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vale transporte;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Refeição no local;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Wellhub;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Seguro de vida;"
-          },
-          {
-            "tipo": "item",
-            "texto": "PPR - Participação nos resultados."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Pronto para uma experiência tão inesquecível quanto um Big Mac? Se inscreva! ⌨"
-          }
-        ]
-      }
-    ]
-  },
-  "12993621": {
-    "fonte": "html",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Como será o seu dia a dia"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "(spoiler: gerar muitos sorrisos faz parte do pacote)!"
-          },
-          {
-            "tipo": "item",
-            "texto": "A gente"
-          },
-          {
-            "tipo": "texto",
-            "texto": "contará com você para as atividades de atendimento aos clientes do"
-          },
-          {
-            "tipo": "texto",
-            "texto": "restaurante. Confira detalhes!"
-          },
-          {
-            "tipo": "item",
-            "texto": "Conferir"
-          },
-          {
-            "tipo": "texto",
-            "texto": "o cardápio, brindes, sistema de som e ar-condicionado, garantindo que o"
-          },
-          {
-            "tipo": "texto",
-            "texto": "salão esteja organizado;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Realizar"
-          },
-          {
-            "tipo": "texto",
-            "texto": "pesquisas rápidas com os clientes;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Buscar"
-          },
-          {
-            "tipo": "texto",
-            "texto": "sempre a satisfação dos clientes se antecipando as suas necessidades;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Suporte"
-          },
-          {
-            "tipo": "texto",
-            "texto": "aos clientes na utilização dos totens de atendimento;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Auxiliar"
-          },
-          {
-            "tipo": "texto",
-            "texto": "o cliente na experiência Digital, garantindo sugestões do cardápio e"
-          },
-          {
-            "tipo": "texto",
-            "texto": "vendas adicionais, através dos totens, Peça e Retire, Pós Venda e McCafé;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Garantir"
-          },
-          {
-            "tipo": "texto",
-            "texto": "a satisfação da experiência familiar."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Ingrediente que não pode faltar 🍔"
-          },
-          {
-            "tipo": "item",
-            "texto": "Ensino médio cursando ou completo."
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Benefícios que deixam tudo ainda mais gostoso 😋"
-          },
-          {
-            "tipo": "item",
-            "texto": "Assistência Médica"
-          },
-          {
-            "tipo": "item",
-            "texto": "Assistência Odontológica;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vale transporte;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Refeição no local;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Gympass;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Seguro de vida;"
-          },
-          {
-            "tipo": "item",
-            "texto": "PPR - Participação nos lucros."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Pronto para uma experiência tão inesquecível quanto um Big Mac? Se inscreva! ⌨"
-          }
-        ]
-      }
-    ]
-  },
-  "12993620": {
-    "fonte": "html",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Como será o seu dia a dia"
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "(spoiler: gerar muitos sorrisos faz parte do pacote)!"
-          },
-          {
-            "tipo": "item",
-            "texto": "A gente contará com você para as atividades operacionais do restaurante: preparar e montar os pedidos; atendimento ao cliente e, também, garantir que ambiente e equipamentos estejam sempre limpos. Confira detalhes!"
-          },
-          {
-            "tipo": "item",
-            "texto": "Atender aos clientes é uma das partes mais importantes do trabalho: é nossa prioridade gerar sorrisos! Você, como atendente, será responsável pelo atendimento nos nossos restaurantes, com atividades como gerar os pedidos e receber o pagamento, inclusive no nosso Drive-Tudo."
-          },
-          {
-            "tipo": "item",
-            "texto": "Preparar as delícias que saem da nossa cozinha: sanduíches, McFritas, bebidas e sobremesas, como a nossa famosa casquinha. 🍦"
-          },
-          {
-            "tipo": "item",
-            "texto": "Você será treinado para operar equipamentos apropriados e, também, sobre como manter nosso super padrão de qualidade, higiene, limpeza e segurança."
-          },
-          {
-            "tipo": "item",
-            "texto": "Limpar a e higienizar nossos equipamentos, pisos, cadeiras, mesas e instalações do restaurante e arredores, sempre de acordo com as orientações e manual de operação."
-          },
-          {
-            "tipo": "item",
-            "texto": "Participar de nossos programas de treinamento, integração e comunicação por meio de reuniões, webinares, sessões de participação e cursos técnicos. O objetivo é garantir que você esteja sempre atualizado tanto na parte técnica quanto operacional."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Ingrediente que não pode faltar 🍔"
-          },
-          {
-            "tipo": "item",
-            "texto": "Ensino médio cursando ou completo."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "A gente vai amar muito se você... 😍"
-          },
-          {
-            "tipo": "item",
-            "texto": "Faz questão de tornar as coisas mais fáceis para as pessoas"
-          },
-          {
-            "tipo": "item",
-            "texto": "Adora gerar sorrisos 😀"
-          },
-          {
-            "tipo": "item",
-            "texto": "Ama contato pessoal e sempre busca oportunidades para interação 🗨"
-          },
-          {
-            "tipo": "item",
-            "texto": "Entende que as necessidades das pessoas são mais importantes do que qualquer tarefa"
-          },
-          {
-            "tipo": "item",
-            "texto": "É comprometido com o bom tratamento entre as pessoas e coloca o respeito acima de tudo"
-          },
-          {
-            "tipo": "item",
-            "texto": "Celebra as diferenças e acredita que cada cliente e cada experiência são únicos!"
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "subtitulo",
-            "texto": "Benefícios que deixam tudo ainda mais gostoso 😋"
-          },
-          {
-            "tipo": "item",
-            "texto": "Assistência Médica"
-          },
-          {
-            "tipo": "item",
-            "texto": "Assistência Odontológica;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vale transporte;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Refeição no local;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Wellhub;"
-          },
-          {
-            "tipo": "item",
-            "texto": "Seguro de vida;"
-          },
-          {
-            "tipo": "item",
-            "texto": "PPR - Participação nos resultados."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Pronto para uma experiência tão inesquecível quanto um Big Mac? Se inscreva! ⌨"
-          }
-        ]
-      }
-    ]
-  },
   "13000068": {
     "fonte": "html",
     "secoes": [
@@ -125886,6 +123469,1879 @@
           {
             "tipo": "subtitulo",
             "texto": "Pronto para uma experiência tão inesquecível quanto um Big Mac? Se inscreva! ⌨"
+          }
+        ]
+      }
+    ]
+  },
+  "13025532": {
+    "fonte": "html",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Como será o seu dia a dia"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "(spoiler: gerar muitos sorrisos faz parte do pacote)!"
+          },
+          {
+            "tipo": "item",
+            "texto": "A gente contará com você para as atividades operacionais do restaurante: preparar e montar os pedidos; atendimento ao cliente e, também, garantir que ambiente e equipamentos estejam sempre limpos. Confira detalhes!"
+          },
+          {
+            "tipo": "item",
+            "texto": "Atender aos clientes é uma das partes mais importantes do trabalho: é nossa prioridade gerar sorrisos! Você, como atendente, será responsável pelo atendimento nos nossos restaurantes, com atividades como gerar os pedidos e receber o pagamento, inclusive no nosso Drive-Tudo."
+          },
+          {
+            "tipo": "item",
+            "texto": "Preparar as delícias que saem da nossa cozinha: sanduíches, McFritas, bebidas e sobremesas, como a nossa famosa casquinha. 🍦"
+          },
+          {
+            "tipo": "item",
+            "texto": "Você será treinado para operar equipamentos apropriados e, também, sobre como manter nosso super padrão de qualidade, higiene, limpeza e segurança."
+          },
+          {
+            "tipo": "item",
+            "texto": "Limpar a e higienizar nossos equipamentos, pisos, cadeiras, mesas e instalações do restaurante e arredores, sempre de acordo com as orientações e manual de operação."
+          },
+          {
+            "tipo": "item",
+            "texto": "Participar de nossos programas de treinamento, integração e comunicação por meio de reuniões, webinares, sessões de participação e cursos técnicos. O objetivo é garantir que você esteja sempre atualizado tanto na parte técnica quanto operacional."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Ingrediente que não pode faltar 🍔"
+          },
+          {
+            "tipo": "item",
+            "texto": "Ensino médio cursando ou completo."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Benefícios que deixam tudo ainda mais gostoso 😋"
+          },
+          {
+            "tipo": "item",
+            "texto": "Assistência Médica"
+          },
+          {
+            "tipo": "item",
+            "texto": "Assistência Odontológica;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vale transporte;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Refeição no local;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Gympass;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Seguro de vida;"
+          },
+          {
+            "tipo": "item",
+            "texto": "PPR - Participação nos lucros."
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Pronto para uma experiência tão inesquecível quanto um Big Mac? Se inscreva! ⌨"
+          }
+        ]
+      }
+    ]
+  },
+  "13025489": {
+    "fonte": "html",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "texto",
+            "texto": "Seu principal desafio será apoiar as estratégias de Marketing de Performance, acompanhando indicadores, analisando resultados de campanhas e contribuindo para identificar oportunidades de melhoria e otimização dos investimentos em mídia."
+          },
+          {
+            "tipo": "item",
+            "texto": "Apoiar o planejamento, acompanhamento e otimização de campanhas de mídia paga em plataformas como Meta Ads e Google Ads."
+          },
+          {
+            "tipo": "item",
+            "texto": "Acompanhar indicadores de performance, como CAC, ROAS, CPA, ROI e taxas de conversão."
+          },
+          {
+            "tipo": "item",
+            "texto": "Analisar resultados das campanhas, identificando oportunidades de melhoria e otimização."
+          },
+          {
+            "tipo": "item",
+            "texto": "Desenvolver e atualizar relatórios e dashboards para acompanhamento dos resultados."
+          },
+          {
+            "tipo": "item",
+            "texto": "Apoiar a análise de investimentos em mídia e a avaliação do retorno das campanhas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Realizar pesquisas e análises de mercado e benchmarking."
+          },
+          {
+            "tipo": "item",
+            "texto": "Apoiar as demais atividades da área de Marketing, incluindo iniciativas de mídia online e offline."
+          },
+          {
+            "tipo": "item",
+            "texto": "Manter interface com agências e parceiros, acompanhando entregas e resultados."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Estar cursando graduação em Marketing, Publicidade e Propaganda, Administração, Engenharia, Economia, Análise de Dados ou áreas correlatas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Previsão de formação a partir de dezembro de 2027."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em Excel ou Google Sheets."
+          },
+          {
+            "tipo": "item",
+            "texto": "Interesse por marketing digital, análise de dados e indicadores de performance."
+          },
+          {
+            "tipo": "item",
+            "texto": "Perfil analítico, raciocínio lógico, organização e atenção aos detalhes."
+          },
+          {
+            "tipo": "item",
+            "texto": "Curiosidade para investigar resultados e identificar oportunidades de melhoria."
+          }
+        ]
+      },
+      {
+        "titulo": "Será um diferencial",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Conhecimento intermediário em Excel ou Google Sheets, incluindo fórmulas e tabelas dinâmicas."
+          },
+          {
+            "tipo": "item",
+            "texto": "Noções de Meta Ads e/ou Google Ads."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em Google Analytics (GA4) ou Looker Studio."
+          },
+          {
+            "tipo": "item",
+            "texto": "Cursos, certificações ou projetos relacionados a Marketing Digital, Performance ou Análise de Dados."
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência acadêmica ou extracurricular com indicadores, relatórios e análise de resultados."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Possibilidade de efetivação ao final do estágio;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Bolsa compatível com o mercado;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Plano Médico e Odontológico;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Aulas de Espanhol gratuitas com professor nativo;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Wellhub: academias e bem-estar;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Zenklub: saúde mental em primeiro lugar;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Seguro de Vida;"
+          },
+          {
+            "tipo": "item",
+            "texto": "VA/VR;"
+          },
+          {
+            "tipo": "item",
+            "texto": "VT;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Day Off no aniversário;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Desconto nos produtos da marca."
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Local de trabalho:"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Av. Europa, São Paulo – SP"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Modelo de trabalho:"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Presencial"
+          }
+        ]
+      }
+    ]
+  },
+  "13025473": {
+    "fonte": "texto",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Atender e realizar contato com clientes, identificando necessidades e apresentando produtos e serviços"
+          },
+          {
+            "tipo": "item",
+            "texto": "Esclarecer dúvidas e fornecer informações de forma clara, cordial e assertiva"
+          },
+          {
+            "tipo": "item",
+            "texto": "Realizar ofertas, argumentações e negociações, seguindo os padrões e roteiros estabelecidos"
+          },
+          {
+            "tipo": "item",
+            "texto": "Executar procedimentos técnicos e operacionais conforme as solicitações recebidas por telefone e/ou e-mail"
+          },
+          {
+            "tipo": "item",
+            "texto": "Registrar os atendimentos e as ações realizadas nos sistemas, garantindo a qualidade e precisão das informações"
+          },
+          {
+            "tipo": "item",
+            "texto": "Classificar e tabular as demandas conforme os critérios estabelecidos, identificando prioridade, gravidade e criticidade"
+          },
+          {
+            "tipo": "item",
+            "texto": "Acompanhar solicitações encaminhadas às áreas responsáveis, realizando follow-up para garantir o cumprimento dos prazos"
+          },
+          {
+            "tipo": "item",
+            "texto": "Apoiar a resolução de problemas e acompanhar as demandas até sua conclusão"
+          },
+          {
+            "tipo": "item",
+            "texto": "Cumprir normas, procedimentos e padrões de atendimento da operação"
+          },
+          {
+            "tipo": "item",
+            "texto": "Zelar pela segurança de seus acessos e pela confidencialidade das informações"
+          },
+          {
+            "tipo": "item",
+            "texto": "Atuar com foco em qualidade, produtividade, satisfação do cliente e alcance de metas."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Ensino médio completo"
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência com atendimento ao cliente, vendas, SAC, call center ou áreas relacionadas"
+          },
+          {
+            "tipo": "item",
+            "texto": "Desejável experiência anterior com atendimento na área da saúde, como clínicas, hospitais, laboratórios, operadoras ou serviços de atendimento"
+          },
+          {
+            "tipo": "item",
+            "texto": "Excelente comunicação verbal e escrita"
+          },
+          {
+            "tipo": "item",
+            "texto": "Perfil acolhedor, empático, paciente e cordial, especialmente no atendimento de situações sensíveis"
+          },
+          {
+            "tipo": "item",
+            "texto": "Habilidade de escuta ativa, buscando compreender as necessidades do cliente antes de apresentar soluções"
+          },
+          {
+            "tipo": "item",
+            "texto": "Capacidade de transmitir informações de forma clara, cuidadosa e responsável"
+          },
+          {
+            "tipo": "item",
+            "texto": "Organização e atenção aos detalhes, especialmente no registro de informações e solicitações"
+          },
+          {
+            "tipo": "item",
+            "texto": "Facilidade para lidar com diferentes perfis de clientes e situações delicadas"
+          },
+          {
+            "tipo": "item",
+            "texto": "Compromisso com a confidencialidade e o sigilo das informações dos clientes"
+          },
+          {
+            "tipo": "item",
+            "texto": "Capacidade de seguir protocolos, procedimentos e orientações estabelecidos para o atendimento"
+          },
+          {
+            "tipo": "item",
+            "texto": "Facilidade para utilizar sistemas e registrar informações com precisão"
+          },
+          {
+            "tipo": "item",
+            "texto": "Boa capacidade de resolução de problemas e gerenciamento de prioridades"
+          },
+          {
+            "tipo": "item",
+            "texto": "Perfil orientado à qualidade, satisfação do cliente e cumprimento de metas"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos básicos em informática"
+          },
+          {
+            "tipo": "item",
+            "texto": "Diferencial: conhecimento de termos, processos ou rotinas relacionados à área da saúde."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Escala e Horário:Escala 5x2 segunda a sexta-feira Horários Disponíveis 10h00 às 18h10, 10h30 às 18h40 e 11h50 às 20h00."
+          }
+        ]
+      },
+      {
+        "titulo": "Local de trabalho",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Unidade Barra FundaR."
+          },
+          {
+            "tipo": "item",
+            "texto": "Inocêncio Tobias, 211 - Parque Industrial Tomas Edson, São Paulo - SP, 01144-000 (sentido rodoviária da barra funda)Modalidade: Presencial"
+          }
+        ]
+      }
+    ]
+  },
+  "13025446": {
+    "fonte": "html",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Como será o seu dia a dia"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "(spoiler: gerar muitos sorrisos faz parte do pacote)!"
+          },
+          {
+            "tipo": "item",
+            "texto": "A gente contará com você para as atividades operacionais do restaurante: preparar e montar os pedidos; atendimento ao cliente e, também, garantir que ambiente e equipamentos estejam sempre limpos. Confira detalhes!"
+          },
+          {
+            "tipo": "item",
+            "texto": "Atender aos clientes é uma das partes mais importantes do trabalho: é nossa prioridade gerar sorrisos! Você, como atendente, será responsável pelo atendimento nos nossos restaurantes, com atividades como gerar os pedidos e receber o pagamento, inclusive no nosso Drive-Tudo."
+          },
+          {
+            "tipo": "item",
+            "texto": "Preparar as delícias que saem da nossa cozinha: sanduíches, McFritas, bebidas e sobremesas, como a nossa famosa casquinha. 🍦"
+          },
+          {
+            "tipo": "item",
+            "texto": "Você será treinado para operar equipamentos apropriados e, também, sobre como manter nosso super padrão de qualidade, higiene, limpeza e segurança."
+          },
+          {
+            "tipo": "item",
+            "texto": "Limpar a e higienizar nossos equipamentos, pisos, cadeiras, mesas e instalações do restaurante e arredores, sempre de acordo com as orientações e manual de operação."
+          },
+          {
+            "tipo": "item",
+            "texto": "Participar de nossos programas de treinamento, integração e comunicação por meio de reuniões, webinares, sessões de participação e cursos técnicos. O objetivo é garantir que você esteja sempre atualizado tanto na parte técnica quanto operacional."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Ingrediente que não pode faltar 🍔"
+          },
+          {
+            "tipo": "item",
+            "texto": "Ensino médio cursando ou completo."
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "A gente vai amar muito se você... 😍"
+          },
+          {
+            "tipo": "item",
+            "texto": "Faz questão de tornar as coisas mais fáceis para as pessoas"
+          },
+          {
+            "tipo": "item",
+            "texto": "Adora gerar sorrisos 😀"
+          },
+          {
+            "tipo": "item",
+            "texto": "Ama contato pessoal e sempre busca oportunidades para interação 🗨"
+          },
+          {
+            "tipo": "item",
+            "texto": "Entende que as necessidades das pessoas são mais importantes do que qualquer tarefa"
+          },
+          {
+            "tipo": "item",
+            "texto": "É comprometido com o bom tratamento entre as pessoas e coloca o respeito acima de tudo"
+          },
+          {
+            "tipo": "item",
+            "texto": "Celebra as diferenças e acredita que cada cliente e cada experiência são únicos!"
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Benefícios que deixam tudo ainda mais gostoso 😋"
+          },
+          {
+            "tipo": "item",
+            "texto": "Assistência Médica"
+          },
+          {
+            "tipo": "item",
+            "texto": "Assistência Odontológica;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vale transporte;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Refeição no local;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Wellhub;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Seguro de vida;"
+          },
+          {
+            "tipo": "item",
+            "texto": "PPR - Participação nos resultados."
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Pronto para uma experiência tão inesquecível quanto um Big Mac? Se inscreva! ⌨"
+          }
+        ]
+      }
+    ]
+  },
+  "13025443": {
+    "fonte": "html",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Como será o seu dia a dia"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "(spoiler: gerar muitos sorrisos faz parte do pacote)!"
+          },
+          {
+            "tipo": "item",
+            "texto": "A gente contará com você para as atividades operacionais do restaurante: preparar e montar os pedidos; atendimento ao cliente e, também, garantir que ambiente e equipamentos estejam sempre limpos. Confira detalhes!"
+          },
+          {
+            "tipo": "item",
+            "texto": "Atender aos clientes é uma das partes mais importantes do trabalho: é nossa prioridade gerar sorrisos! Você, como atendente, será responsável pelo atendimento nos nossos restaurantes, com atividades como gerar os pedidos e receber o pagamento, inclusive no nosso Drive-Tudo."
+          },
+          {
+            "tipo": "item",
+            "texto": "Preparar as delícias que saem da nossa cozinha: sanduíches, McFritas, bebidas e sobremesas, como a nossa famosa casquinha. 🍦"
+          },
+          {
+            "tipo": "item",
+            "texto": "Você será treinado para operar equipamentos apropriados e, também, sobre como manter nosso super padrão de qualidade, higiene, limpeza e segurança."
+          },
+          {
+            "tipo": "item",
+            "texto": "Limpar a e higienizar nossos equipamentos, pisos, cadeiras, mesas e instalações do restaurante e arredores, sempre de acordo com as orientações e manual de operação."
+          },
+          {
+            "tipo": "item",
+            "texto": "Participar de nossos programas de treinamento, integração e comunicação por meio de reuniões, webinares, sessões de participação e cursos técnicos. O objetivo é garantir que você esteja sempre atualizado tanto na parte técnica quanto operacional."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Ingrediente que não pode faltar 🍔"
+          },
+          {
+            "tipo": "item",
+            "texto": "Ensino médio cursando ou completo."
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "A gente vai amar muito se você... 😍"
+          },
+          {
+            "tipo": "item",
+            "texto": "Faz questão de tornar as coisas mais fáceis para as pessoas"
+          },
+          {
+            "tipo": "item",
+            "texto": "Adora gerar sorrisos 😀"
+          },
+          {
+            "tipo": "item",
+            "texto": "Ama contato pessoal e sempre busca oportunidades para interação 🗨"
+          },
+          {
+            "tipo": "item",
+            "texto": "Entende que as necessidades das pessoas são mais importantes do que qualquer tarefa"
+          },
+          {
+            "tipo": "item",
+            "texto": "É comprometido com o bom tratamento entre as pessoas e coloca o respeito acima de tudo"
+          },
+          {
+            "tipo": "item",
+            "texto": "Celebra as diferenças e acredita que cada cliente e cada experiência são únicos!"
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Benefícios que deixam tudo ainda mais gostoso 😋"
+          },
+          {
+            "tipo": "item",
+            "texto": "Assistência Médica"
+          },
+          {
+            "tipo": "item",
+            "texto": "Assistência Odontológica;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vale transporte;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Refeição no local;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Wellhub;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Seguro de vida;"
+          },
+          {
+            "tipo": "item",
+            "texto": "PPR - Participação nos resultados."
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Pronto para uma experiência tão inesquecível quanto um Big Mac? Se inscreva! ⌨"
+          }
+        ]
+      }
+    ]
+  },
+  "13025440": {
+    "fonte": "html",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Como será o seu dia a dia"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "(spoiler: gerar muitos sorrisos faz parte do pacote)!"
+          },
+          {
+            "tipo": "item",
+            "texto": "A gente contará com você para as atividades operacionais do restaurante: preparar e montar os pedidos; atendimento ao cliente e, também, garantir que ambiente e equipamentos estejam sempre limpos. Confira detalhes!"
+          },
+          {
+            "tipo": "item",
+            "texto": "Atender aos clientes é uma das partes mais importantes do trabalho: é nossa prioridade gerar sorrisos! Você, como atendente, será responsável pelo atendimento nos nossos restaurantes, com atividades como gerar os pedidos e receber o pagamento, inclusive no nosso Drive-Tudo."
+          },
+          {
+            "tipo": "item",
+            "texto": "Preparar as delícias que saem da nossa cozinha: sanduíches, McFritas, bebidas e sobremesas, como a nossa famosa casquinha. 🍦"
+          },
+          {
+            "tipo": "item",
+            "texto": "Você será treinado para operar equipamentos apropriados e, também, sobre como manter nosso super padrão de qualidade, higiene, limpeza e segurança."
+          },
+          {
+            "tipo": "item",
+            "texto": "Limpar a e higienizar nossos equipamentos, pisos, cadeiras, mesas e instalações do restaurante e arredores, sempre de acordo com as orientações e manual de operação."
+          },
+          {
+            "tipo": "item",
+            "texto": "Participar de nossos programas de treinamento, integração e comunicação por meio de reuniões, webinares, sessões de participação e cursos técnicos. O objetivo é garantir que você esteja sempre atualizado tanto na parte técnica quanto operacional."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Ingrediente que não pode faltar 🍔"
+          },
+          {
+            "tipo": "item",
+            "texto": "Ensino médio cursando ou completo."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Benefícios que deixam tudo ainda mais gostoso 😋"
+          },
+          {
+            "tipo": "item",
+            "texto": "Assistência Médica"
+          },
+          {
+            "tipo": "item",
+            "texto": "Assistência Odontológica;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vale transporte;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Refeição no local;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Gympass;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Seguro de vida;"
+          },
+          {
+            "tipo": "item",
+            "texto": "PPR - Participação nos lucros."
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Pronto para uma experiência tão inesquecível quanto um Big Mac? Se inscreva! ⌨"
+          }
+        ]
+      }
+    ]
+  },
+  "12990282": {
+    "fonte": "html",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "texto",
+            "texto": "Profissional responsável por efetuar vendas, auxiliar e retirar dúvidas técnicas de clientes, prospecção de novos clientes através de ligações, compreender as suas necessidades e fornecer soluções. Acompanhamento de pedidos, negociações de vendas e atendimento no geral. Perfil comercial, proativo, boa comunicação, criatividade, escuta ativa, alta habilidade com negociação, facilidade para lidar com objeções."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Ensino Médio Completo,"
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência com vendas de peças (obrigatório);"
+          },
+          {
+            "tipo": "item",
+            "texto": "Ter experiência com atendimento ao cliente, atendimentos digitais e ter boa comunicação."
+          },
+          {
+            "tipo": "item",
+            "texto": "Ter atuado com vendas de peças (diretamente) em autopeças ou concessionárias."
+          },
+          {
+            "tipo": "item",
+            "texto": "Atendimento ao cliente em canais digitais, esclarecimento de dúvidas, monitoramento de níveis de serviço e satisfação, suporte pós-venda, além de acompanhamento de vendas e atendimentos."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "BENEFÍCIOS"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Vale Alimentação e Refeição Flexíveis;"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Plano de Saúde;"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Plano Odontológico e Odontox;"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Wellhub e TotalPass;"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Academia Bio Ritmo exclusiva para Colaboradores:"
+          },
+          {
+            "tipo": "texto",
+            "texto": "no Complexo Matriz;"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Participação nos Lucros - PLR;"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Programa de Ações: Porto em Ação:"
+          },
+          {
+            "tipo": "texto",
+            "texto": "complementar à PLR até 2030;"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Quadras de Areia e Poliesportiva:"
+          },
+          {
+            "tipo": "texto",
+            "texto": "no Complexo Matriz;"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Estúdio de Música;"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Vale-Transporte;"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Serviços de Transporte de Vans;"
+          },
+          {
+            "tipo": "texto",
+            "texto": "disponibilizadas nas principais estações de acesso à Porto (Luz, Barra Funda, Santa Cecília e Júlio Prestes);"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Licença Parental Estendida:"
+          },
+          {
+            "tipo": "texto",
+            "texto": "até 40 dias para todas as configurações familiares;"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Licença Maternidade Estendida"
+          },
+          {
+            "tipo": "texto",
+            "texto": "de 6 meses.;"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Ambulatório Médico com Especialidades:"
+          },
+          {
+            "tipo": "texto",
+            "texto": "no Complexo Matriz e Barra Funda;"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Auxílio creche ou babá;"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Seguro de Vida;"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Previdência Privada - PortoPrev;"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Desconto em Produtos e Serviços;"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Bolsa de estudos: Reembolso para graduação, pós ou MBA;"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Corridas mensais:"
+          },
+          {
+            "tipo": "texto",
+            "texto": "subsídio para as principais corridas de ruas de São Paulo"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Reembolso para idiomas (inglês ou espanhol);"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Teatro Porto:"
+          },
+          {
+            "tipo": "texto",
+            "texto": "sessões exclusivas para Colaboradores;"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Biblioteca;"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Sala de descanso:"
+          },
+          {
+            "tipo": "texto",
+            "texto": "no completo Matriz"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Salão de jogos:"
+          },
+          {
+            "tipo": "texto",
+            "texto": "no complexo Matriz"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Serviços de massagem e podologia:"
+          },
+          {
+            "tipo": "texto",
+            "texto": "no completo Matriz"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Local de trabalho:"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Local (Atuamos com modelos híbridos, que serão explorados no processo seletivo);"
+          }
+        ]
+      }
+    ]
+  },
+  "13025404": {
+    "fonte": "html",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "texto",
+            "texto": "Organizar, administrar e manter atualizado o acervo bibliográfico, assegurando sua conservação e fácil acesso."
+          },
+          {
+            "tipo": "texto",
+            "texto": "Planejar e executar atividades de organização, catalogação, classificação e indexação de livros, periódicos e demais materiais."
+          },
+          {
+            "tipo": "texto",
+            "texto": "Realizar o atendimento e a orientação de alunos, professores e colaboradores nas consultas e pesquisas."
+          },
+          {
+            "tipo": "texto",
+            "texto": "Incentivar o hábito da leitura e promover ações de estímulo à literatura e à pesquisa."
+          },
+          {
+            "tipo": "texto",
+            "texto": "Desenvolver projetos e atividades de incentivo à leitura, considerando as diferentes faixas etárias e etapas de ensino."
+          },
+          {
+            "tipo": "texto",
+            "texto": "Apoiar os professores no desenvolvimento de atividades pedagógicas e projetos interdisciplinares que envolvam a biblioteca."
+          },
+          {
+            "tipo": "texto",
+            "texto": "Organizar campanhas, exposições literárias, rodas de leitura e eventos culturais."
+          },
+          {
+            "tipo": "texto",
+            "texto": "Acompanhar empréstimos, devoluções e circulação dos materiais, mantendo os registros atualizados."
+          },
+          {
+            "tipo": "texto",
+            "texto": "Zelar pela organização, conservação e ambientação do espaço da biblioteca, tornando-o acolhedor e estimulante."
+          },
+          {
+            "tipo": "texto",
+            "texto": "Contribuir para que a biblioteca seja um espaço de aprendizagem, criatividade, descoberta e construção do conhecimento."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "texto",
+            "texto": "Ensino Superior completo em Biblioteconomia."
+          },
+          {
+            "tipo": "texto",
+            "texto": "Registro ativo no Conselho Regional de Biblioteconomia (CRB)."
+          },
+          {
+            "tipo": "texto",
+            "texto": "Experiência em bibliotecas escolares ou ambientes educacionais será considerada um diferencial."
+          },
+          {
+            "tipo": "texto",
+            "texto": "Conhecimento em organização, catalogação, classificação e gestão de acervos bibliográficos."
+          },
+          {
+            "tipo": "texto",
+            "texto": "Familiaridade com sistemas de gerenciamento de bibliotecas e ferramentas digitais de pesquisa."
+          },
+          {
+            "tipo": "texto",
+            "texto": "Boa comunicação, organização e habilidade no relacionamento com crianças, adolescentes e educadores."
+          },
+          {
+            "tipo": "texto",
+            "texto": "Criatividade e iniciativa para desenvolver projetos de incentivo à leitura e à formação de leitores."
+          },
+          {
+            "tipo": "texto",
+            "texto": "Capacidade de planejamento, gestão de processos e organização de atividades."
+          },
+          {
+            "tipo": "texto",
+            "texto": "Afinidade com o ambiente educacional e identificação com os valores e princípios da Escola do Futuro."
+          },
+          {
+            "tipo": "texto",
+            "texto": "Inglês intermediário será considerado um diferencial, considerando nosso contexto multicultural e bilíngue."
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Perfil desejado:"
+          },
+          {
+            "tipo": "texto",
+            "texto": "buscamos um profissional acolhedor, dinâmico, organizado e comprometido com a educação, que compreenda a biblioteca como um espaço vivo de aprendizagem, cultura, descoberta e transformação."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "texto",
+            "texto": "● Benefícios:"
+          },
+          {
+            "tipo": "texto",
+            "texto": "VA"
+          },
+          {
+            "tipo": "texto",
+            "texto": "VT"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Convênio médico"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Convênio odontológico"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Convênio farmácia"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Seguro de Vida"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Abono Especial"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Alimentação na instituição s/custo"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Convênio Totalpass"
+          }
+        ]
+      }
+    ]
+  },
+  "13025392": {
+    "fonte": "html",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Como será o seu dia a dia"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "(spoiler: gerar muitos sorrisos faz parte do pacote)!"
+          },
+          {
+            "tipo": "item",
+            "texto": "A gente contará com você para as atividades operacionais do restaurante: preparar e montar os pedidos; atendimento ao cliente e, também, garantir que ambiente e equipamentos estejam sempre limpos. Confira detalhes!"
+          },
+          {
+            "tipo": "item",
+            "texto": "Atender aos clientes é uma das partes mais importantes do trabalho: é nossa prioridade gerar sorrisos! Você, como atendente, será responsável pelo atendimento nos nossos restaurantes, com atividades como gerar os pedidos e receber o pagamento, inclusive no nosso Drive-Tudo."
+          },
+          {
+            "tipo": "item",
+            "texto": "Preparar as delícias que saem da nossa cozinha: sanduíches, McFritas, bebidas e sobremesas, como a nossa famosa casquinha. 🍦"
+          },
+          {
+            "tipo": "item",
+            "texto": "Você será treinado para operar equipamentos apropriados e, também, sobre como manter nosso super padrão de qualidade, higiene, limpeza e segurança."
+          },
+          {
+            "tipo": "item",
+            "texto": "Limpar a e higienizar nossos equipamentos, pisos, cadeiras, mesas e instalações do restaurante e arredores, sempre de acordo com as orientações e manual de operação."
+          },
+          {
+            "tipo": "item",
+            "texto": "Participar de nossos programas de treinamento, integração e comunicação por meio de reuniões, webinares, sessões de participação e cursos técnicos. O objetivo é garantir que você esteja sempre atualizado tanto na parte técnica quanto operacional."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Ingrediente que não pode faltar 🍔"
+          },
+          {
+            "tipo": "item",
+            "texto": "Ensino médio cursando ou completo."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Benefícios que deixam tudo ainda mais gostoso 😋"
+          },
+          {
+            "tipo": "item",
+            "texto": "Assistência Médica"
+          },
+          {
+            "tipo": "item",
+            "texto": "Assistência Odontológica;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vale transporte;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Refeição no local;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Gympass;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Seguro de vida;"
+          },
+          {
+            "tipo": "item",
+            "texto": "PPR - Participação nos lucros."
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Pronto para uma experiência tão inesquecível quanto um Big Mac? Se inscreva! ⌨"
+          }
+        ]
+      }
+    ]
+  },
+  "13025391": {
+    "fonte": "html",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Como será o seu dia a dia"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "(spoiler: gerar muitos sorrisos faz parte do pacote)!"
+          },
+          {
+            "tipo": "item",
+            "texto": "A gente contará com você para as atividades operacionais do restaurante: preparar e montar os pedidos; atendimento ao cliente e, também, garantir que ambiente e equipamentos estejam sempre limpos. Confira detalhes!"
+          },
+          {
+            "tipo": "item",
+            "texto": "Atender aos clientes é uma das partes mais importantes do trabalho: é nossa prioridade gerar sorrisos! Você, como atendente, será responsável pelo atendimento nos nossos restaurantes, com atividades como gerar os pedidos e receber o pagamento, inclusive no nosso Drive-Tudo."
+          },
+          {
+            "tipo": "item",
+            "texto": "Preparar as delícias que saem da nossa cozinha: sanduíches, McFritas, bebidas e sobremesas, como a nossa famosa casquinha. 🍦"
+          },
+          {
+            "tipo": "item",
+            "texto": "Você será treinado para operar equipamentos apropriados e, também, sobre como manter nosso super padrão de qualidade, higiene, limpeza e segurança."
+          },
+          {
+            "tipo": "item",
+            "texto": "Limpar a e higienizar nossos equipamentos, pisos, cadeiras, mesas e instalações do restaurante e arredores, sempre de acordo com as orientações e manual de operação."
+          },
+          {
+            "tipo": "item",
+            "texto": "Participar de nossos programas de treinamento, integração e comunicação por meio de reuniões, webinares, sessões de participação e cursos técnicos. O objetivo é garantir que você esteja sempre atualizado tanto na parte técnica quanto operacional."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Ingrediente que não pode faltar 🍔"
+          },
+          {
+            "tipo": "item",
+            "texto": "Ensino médio cursando ou completo."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Benefícios que deixam tudo ainda mais gostoso 😋"
+          },
+          {
+            "tipo": "item",
+            "texto": "Assistência Médica"
+          },
+          {
+            "tipo": "item",
+            "texto": "Assistência Odontológica;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vale transporte;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Refeição no local;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Gympass;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Seguro de vida;"
+          },
+          {
+            "tipo": "item",
+            "texto": "PPR - Participação nos lucros."
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Pronto para uma experiência tão inesquecível quanto um Big Mac? Se inscreva! ⌨"
+          }
+        ]
+      }
+    ]
+  },
+  "13025387": {
+    "fonte": "html",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Como será o seu dia a dia"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "(spoiler: gerar muitos sorrisos faz parte do pacote)!"
+          },
+          {
+            "tipo": "item",
+            "texto": "A gente contará com você para as atividades operacionais do restaurante: preparar e montar os pedidos; atendimento ao cliente e, também, garantir que ambiente e equipamentos estejam sempre limpos. Confira detalhes!"
+          },
+          {
+            "tipo": "item",
+            "texto": "Atender aos clientes é uma das partes mais importantes do trabalho: é nossa prioridade gerar sorrisos! Você, como atendente, será responsável pelo atendimento nos nossos restaurantes, com atividades como gerar os pedidos e receber o pagamento, inclusive no nosso Drive-Tudo."
+          },
+          {
+            "tipo": "item",
+            "texto": "Preparar as delícias que saem da nossa cozinha: sanduíches, McFritas, bebidas e sobremesas, como a nossa famosa casquinha. 🍦"
+          },
+          {
+            "tipo": "item",
+            "texto": "Você será treinado para operar equipamentos apropriados e, também, sobre como manter nosso super padrão de qualidade, higiene, limpeza e segurança."
+          },
+          {
+            "tipo": "item",
+            "texto": "Limpar a e higienizar nossos equipamentos, pisos, cadeiras, mesas e instalações do restaurante e arredores, sempre de acordo com as orientações e manual de operação."
+          },
+          {
+            "tipo": "item",
+            "texto": "Participar de nossos programas de treinamento, integração e comunicação por meio de reuniões, webinares, sessões de participação e cursos técnicos. O objetivo é garantir que você esteja sempre atualizado tanto na parte técnica quanto operacional."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Ingrediente que não pode faltar 🍔"
+          },
+          {
+            "tipo": "item",
+            "texto": "Ensino médio cursando ou completo."
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "A gente vai amar muito se você... 😍"
+          },
+          {
+            "tipo": "item",
+            "texto": "Faz questão de tornar as coisas mais fáceis para as pessoas"
+          },
+          {
+            "tipo": "item",
+            "texto": "Adora gerar sorrisos 😀"
+          },
+          {
+            "tipo": "item",
+            "texto": "Ama contato pessoal e sempre busca oportunidades para interação 🗨"
+          },
+          {
+            "tipo": "item",
+            "texto": "Entende que as necessidades das pessoas são mais importantes do que qualquer tarefa"
+          },
+          {
+            "tipo": "item",
+            "texto": "É comprometido com o bom tratamento entre as pessoas e coloca o respeito acima de tudo"
+          },
+          {
+            "tipo": "item",
+            "texto": "Celebra as diferenças e acredita que cada cliente e cada experiência são únicos!"
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Benefícios que deixam tudo ainda mais gostoso 😋"
+          },
+          {
+            "tipo": "item",
+            "texto": "Assistência Médica"
+          },
+          {
+            "tipo": "item",
+            "texto": "Assistência Odontológica;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vale transporte;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Refeição no local;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Wellhub;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Seguro de vida;"
+          },
+          {
+            "tipo": "item",
+            "texto": "PPR - Participação nos resultados."
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Pronto para uma experiência tão inesquecível quanto um Big Mac? Se inscreva! ⌨"
+          }
+        ]
+      }
+    ]
+  },
+  "13000428": {
+    "fonte": "texto",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Resumo das atividades:Controlar, triar e realizar liberação de acesso aos prestadores de serviços, visitantes, clientes ou condôminos, conforme normas e procedimentos de segurança e características do local de trabalhoReceber, separar e entregar correspondências aos respectivos destinatáriosAtuar de forma a cumprir normas e procedimentos internos do local de trabalho e da empresaMediar comunicação e orientações nas situações de conflitos, evitando possíveis intercorrências que afetem o bom funcionamento e rotina do localPreencher, diariamente, relatórios e livro de ocorrênciasRequisitos e qualificaçõesBoa comunicação"
+          },
+          {
+            "tipo": "item",
+            "texto": "Disciplina"
+          },
+          {
+            "tipo": "item",
+            "texto": "Postura"
+          },
+          {
+            "tipo": "item",
+            "texto": "Iniciativa"
+          },
+          {
+            "tipo": "item",
+            "texto": "Tecnologia"
+          },
+          {
+            "tipo": "item",
+            "texto": "Acima de 18 anos."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Vale Refeição R$26,03Cesta Básica R$205,91Assistência Médica OpcionalAssistência Odontológica opcional_Credencial Plena do SESCUniGR (Plataforma exclusiva de cursos e treinamentos para o desenvolvimento da sua carreira)."
+          }
+        ]
+      }
+    ]
+  },
+  "13025360": {
+    "fonte": "html",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Principais atribuições:"
+          },
+          {
+            "tipo": "item",
+            "texto": "Saber mostrar o que temos de melhor em calçados, de acordo com as necessidades e especificações de cada cliente, além de destacar as tecnologias disponíveis no mercado."
+          },
+          {
+            "tipo": "item",
+            "texto": "Dar aquele show de conhecimento para os nossos clientes, com muita energia e disposição."
+          },
+          {
+            "tipo": "item",
+            "texto": "Atender e orientar os clientes, garantindo uma experiência de compra positiva e personalizada."
+          },
+          {
+            "tipo": "item",
+            "texto": "Manter a organização e apresentação da loja para que o ambiente esteja sempre pronto para o jogo acontecer."
+          },
+          {
+            "tipo": "item",
+            "texto": "Contribuir para o alcance das metas de vendas e resultados da equipe."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Requisitos obrigatórios:"
+          },
+          {
+            "tipo": "item",
+            "texto": "Ensino Médio completo."
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência com vendas e/ou atendimento ao cliente."
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Requisitos desejáveis(diferencial):"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimento em calçados esportivos."
+          },
+          {
+            "tipo": "item",
+            "texto": "Paixão por esporte e trabalho em equipe."
+          },
+          {
+            "tipo": "item",
+            "texto": "Boa comunicação e energia para interagir com os clientes."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Benefícios:"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Aqui no nosso #TimeDeCampeões você também conquista:"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vale refeição/alimentação"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vale transporte"
+          },
+          {
+            "tipo": "item",
+            "texto": "Assistência médica e odontológica (após 3 meses)"
+          },
+          {
+            "tipo": "item",
+            "texto": "Seguro de vida"
+          },
+          {
+            "tipo": "item",
+            "texto": "Wellhub"
+          },
+          {
+            "tipo": "item",
+            "texto": "Desconto em farmácias parceiras"
+          },
+          {
+            "tipo": "item",
+            "texto": "Desconto em produtos no site e app da Centauro"
+          },
+          {
+            "tipo": "item",
+            "texto": "PAC – Programa de Acolhimento ao Colaborador"
+          },
+          {
+            "tipo": "item",
+            "texto": "Empresa Cidadã – licença maternidade e paternidade estendida"
+          },
+          {
+            "tipo": "item",
+            "texto": "Convênio com o SESC"
+          },
+          {
+            "tipo": "item",
+            "texto": "PPR (Programa de Participação nos Resultados)"
+          },
+          {
+            "tipo": "item",
+            "texto": "Petlove"
+          },
+          {
+            "tipo": "item",
+            "texto": "Ativa – cooperativa de colaboradores"
+          }
+        ]
+      }
+    ]
+  },
+  "13016913": {
+    "fonte": "html",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Saber mostrar o que temos de melhor em calçados, de acordo com as necessidades e especificações de cada cliente, além de destacar as tecnologias disponíveis no mercado."
+          },
+          {
+            "tipo": "item",
+            "texto": "Dar aquele show de conhecimento para os nossos clientes, com muita energia e disposição."
+          },
+          {
+            "tipo": "item",
+            "texto": "Atender e orientar os clientes, garantindo uma experiência de compra positiva e personalizada."
+          },
+          {
+            "tipo": "item",
+            "texto": "Manter a organização e apresentação da loja para que o ambiente esteja sempre pronto para o jogo acontecer."
+          },
+          {
+            "tipo": "item",
+            "texto": "Contribuir para o alcance das metas de vendas e resultados da equipe."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Requisitos obrigatórios:"
+          },
+          {
+            "tipo": "item",
+            "texto": "Ensino Médio completo."
+          },
+          {
+            "tipo": "texto",
+            "texto": "Experiência com vendas e/ou atendimento ao cliente."
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Requisitos desejáveis(diferencial):"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Conhecimento em calçados esportivos."
+          },
+          {
+            "tipo": "texto",
+            "texto": "Paixão por esporte e trabalho em equipe."
+          },
+          {
+            "tipo": "texto",
+            "texto": "Boa comunicação e energia para interagir com os clientes."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Benefícios:"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Aqui no nosso #TimeDeCampeões você também conquista:"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vale refeição/alimentação"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vale transporte"
+          },
+          {
+            "tipo": "item",
+            "texto": "Assistência médica e odontológica (após 3 meses)"
+          },
+          {
+            "tipo": "item",
+            "texto": "Seguro de vida"
+          },
+          {
+            "tipo": "item",
+            "texto": "Wellhub"
+          },
+          {
+            "tipo": "item",
+            "texto": "Desconto em farmácias parceiras"
+          },
+          {
+            "tipo": "item",
+            "texto": "Desconto em produtos no site e app da Centauro"
+          },
+          {
+            "tipo": "item",
+            "texto": "PAC – Programa de Acolhimento ao Colaborador"
+          },
+          {
+            "tipo": "item",
+            "texto": "Empresa Cidadã – licença maternidade e paternidade estendida"
+          },
+          {
+            "tipo": "item",
+            "texto": "Convênio com o SESC"
+          },
+          {
+            "tipo": "item",
+            "texto": "PPR (Programa de Participação nos Resultados)"
+          },
+          {
+            "tipo": "item",
+            "texto": "Petlove"
+          },
+          {
+            "tipo": "item",
+            "texto": "Ativa – cooperativa de colaboradores"
+          }
+        ]
+      }
+    ]
+  },
+  "13016819": {
+    "fonte": "html",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Saber mostrar o que temos de melhor em calçados, de acordo com as necessidades e especificações de cada cliente, além de destacar as tecnologias disponíveis no mercado."
+          },
+          {
+            "tipo": "item",
+            "texto": "Dar aquele show de conhecimento para os nossos clientes, com muita energia e disposição."
+          },
+          {
+            "tipo": "item",
+            "texto": "Atender e orientar os clientes, garantindo uma experiência de compra positiva e personalizada."
+          },
+          {
+            "tipo": "item",
+            "texto": "Manter a organização e apresentação da loja para que o ambiente esteja sempre pronto para o jogo acontecer."
+          },
+          {
+            "tipo": "item",
+            "texto": "Contribuir para o alcance das metas de vendas e resultados da equipe."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Requisitos obrigatórios:"
+          },
+          {
+            "tipo": "item",
+            "texto": "Ensino Médio completo."
+          },
+          {
+            "tipo": "texto",
+            "texto": "Experiência com vendas e/ou atendimento ao cliente."
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Requisitos desejáveis(diferencial):"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Conhecimento em calçados esportivos."
+          },
+          {
+            "tipo": "texto",
+            "texto": "Paixão por esporte e trabalho em equipe."
+          },
+          {
+            "tipo": "texto",
+            "texto": "Boa comunicação e energia para interagir com os clientes."
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Sobre a vaga:"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Que tal entrar para o nosso #TimedeCampeões? Aqui é lugar de gente que tem sede de vitória, é apaixonado por esporte, acredita no trabalho em equipe e está disposto a correr junto com os nossos clientes. Esta convocação é para você, que tem garra e paixão por vencer e quer assumir uma posição peça-chave do nosso time, afinal, a loja tem que estar organizada para o jogo acontecer."
+          },
+          {
+            "tipo": "texto",
+            "texto": "A Centauro é a maior empresa de artigos esportivos da América Latina. Nossa maior missão é mobilizar pessoas e transformar vidas por meio do esporte, por isso, nos orgulhamos da nossa trajetória, que iniciou em 1981 e resultou em nossas mais de 220 lojas, presentes em todo território nacional."
+          },
+          {
+            "tipo": "texto",
+            "texto": "Por aqui, cada jogada é ensaiada e nossos craques contam com técnicos, líderes de lojas e todas as ferramentas necessárias para uma visão estratégica de jogo! O clima em loja é de descontração, mas quando chega a hora da partida, cada craque veste a camisa da sua posição e joga junto dos clientes. E se você precisar de ajuda, saiba que nosso time #jogaentrosado, afinal, aqui #miramosotopo."
+          },
+          {
+            "tipo": "texto",
+            "texto": "Muito mais que uma loja, a Centauro é um lugar de histórias escritas por vencedores. Vem fazer seu nome, vem fazer parte do nosso #TimeDeCampeões! 🏆"
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Benefícios:"
+          },
+          {
+            "tipo": "texto",
+            "texto": "Aqui no nosso #TimeDeCampeões você também conquista:"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vale refeição/alimentação"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vale transporte"
+          },
+          {
+            "tipo": "item",
+            "texto": "Assistência médica e odontológica (após 3 meses)"
+          },
+          {
+            "tipo": "item",
+            "texto": "Seguro de vida"
+          },
+          {
+            "tipo": "item",
+            "texto": "Wellhub"
+          },
+          {
+            "tipo": "item",
+            "texto": "Desconto em farmácias parceiras"
+          },
+          {
+            "tipo": "item",
+            "texto": "Desconto em produtos no site e app da Centauro"
+          },
+          {
+            "tipo": "item",
+            "texto": "PAC – Programa de Acolhimento ao Colaborador"
+          },
+          {
+            "tipo": "item",
+            "texto": "Empresa Cidadã – licença maternidade e paternidade estendida"
+          },
+          {
+            "tipo": "item",
+            "texto": "Convênio com o SESC"
+          },
+          {
+            "tipo": "item",
+            "texto": "PPR (Programa de Participação nos Resultados)"
+          },
+          {
+            "tipo": "item",
+            "texto": "Petlove"
+          },
+          {
+            "tipo": "item",
+            "texto": "Ativa – cooperativa de colaboradores"
           }
         ]
       }

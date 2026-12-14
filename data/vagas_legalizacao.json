@@ -493,6 +493,23 @@
     "fonte": "Catho"
   },
   {
+    "id": "li-4497818816",
+    "name": "Assistente Paralegal - Propriedade Intelectual",
+    "workplaceType": "on-site",
+    "jobUrl": "https://br.linkedin.com/jobs/view/assistente-paralegal-propriedade-intelectual-at-jur%C3%ADdico-vagas-4497818816",
+    "publishedDate": "2026-12-02T15:00:00.000Z",
+    "topic": "Paralegal",
+    "data_formatada_br": "02/12/2026 às 12:00",
+    "careerPageName": "Jurídico Vagas",
+    "careerPageUrl": "",
+    "careerPageLogo": "",
+    "isRemoteWork": false,
+    "city": "São Paulo",
+    "state": "São Paulo",
+    "country": "",
+    "fonte": "LinkedIn"
+  },
+  {
     "id": "ij-12271427",
     "name": "Assistente Paralegal",
     "workplaceType": "on-site",
@@ -1222,39 +1239,5 @@
     "state": "São Paulo",
     "country": "",
     "fonte": "InfoJobs"
-  },
-  {
-    "id": "ca-37513895",
-    "name": "Assistente Societário",
-    "workplaceType": "on-site",
-    "jobUrl": "https://www.catho.com.br/vagas/assistente-societario/37513895",
-    "publishedDate": "2026-11-14T01:39:37.000Z",
-    "topic": "Societário",
-    "data_formatada_br": "13/11/2026 às 22:39",
-    "careerPageName": "RECSERV CONTABILIDADE",
-    "careerPageUrl": "",
-    "careerPageLogo": "",
-    "isRemoteWork": false,
-    "city": "São Paulo",
-    "state": "São Paulo",
-    "country": "",
-    "fonte": "Catho"
-  },
-  {
-    "id": "ca-39259999",
-    "name": "Assistente de Legalização de Empresas",
-    "workplaceType": "on-site",
-    "jobUrl": "https://www.catho.com.br/vagas/assistente-de-legalizacao-de-empresas/39259999",
-    "publishedDate": "2026-11-14T01:39:06.000Z",
-    "topic": "Legalização",
-    "data_formatada_br": "13/11/2026 às 22:39",
-    "careerPageName": "LF CONSULTORIA RH",
-    "careerPageUrl": "",
-    "careerPageLogo": "",
-    "isRemoteWork": false,
-    "city": "São Paulo",
-    "state": "São Paulo",
-    "country": "",
-    "fonte": "Catho"
   }
 ]
