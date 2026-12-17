@@ -1,5 +1,39 @@
 [
   {
+    "id": "13044419",
+    "name": "Analista de Atendimento Societário",
+    "workplaceType": "remote",
+    "jobUrl": "https://trabalhenacontaja.gupy.io/job/eyJqb2JJZCI6MTMwNDQ0MTksInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publishedDate": "2026-12-16T21:29:21.941Z",
+    "topic": "Societário Remoto",
+    "data_formatada_br": "16/12/2026 às 18:29",
+    "careerPageName": "Contajá Contabilidade Online",
+    "careerPageUrl": "",
+    "careerPageLogo": "https://attachments.gupy.io/production/companies/44098/career/88252/images/2026-01-06_11-05_companyLogoUrl.png",
+    "isRemoteWork": false,
+    "city": "",
+    "state": "",
+    "country": "",
+    "fonte": "Gupy"
+  },
+  {
+    "id": "13038132",
+    "name": "Analista de Legalização III - Regularizações",
+    "workplaceType": "on-site",
+    "jobUrl": "https://cidadecenternorte.gupy.io/job/eyJqb2JJZCI6MTMwMzgxMzIsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal",
+    "publishedDate": "2026-12-16T20:11:16.894Z",
+    "topic": "Legalização",
+    "data_formatada_br": "16/12/2026 às 17:11",
+    "careerPageName": "Cidade Center Norte",
+    "careerPageUrl": "",
+    "careerPageLogo": "https://attachments.gupy.io/production/companies/874/career/1194/images/2024-12-27_16-25_companyLogoUrl.png",
+    "isRemoteWork": false,
+    "city": "São Paulo",
+    "state": "São Paulo",
+    "country": "",
+    "fonte": "Gupy"
+  },
+  {
     "id": "13037335",
     "name": "Assistente de Atendimento Societário ",
     "workplaceType": "remote",
@@ -1307,22 +1341,5 @@
     "state": "São Paulo",
     "country": "",
     "fonte": "Catho"
-  },
-  {
-    "id": "li-4491532263",
-    "name": "Analista Paralegal",
-    "workplaceType": "on-site",
-    "jobUrl": "https://br.linkedin.com/jobs/view/analista-paralegal-at-jobbol-4491532263",
-    "publishedDate": "2026-11-16T15:00:00.000Z",
-    "topic": "Paralegal",
-    "data_formatada_br": "16/11/2026 às 12:00",
-    "careerPageName": "Jobbol",
-    "careerPageUrl": "",
-    "careerPageLogo": "",
-    "isRemoteWork": false,
-    "city": "São Paulo",
-    "state": "São Paulo",
-    "country": "",
-    "fonte": "LinkedIn"
   }
 ]
