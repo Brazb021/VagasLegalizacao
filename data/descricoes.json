@@ -1842,154 +1842,6 @@
       }
     ]
   },
-  "13064022": {
-    "fonte": "html",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Planejar e ministrar aulas de Química para as turmas do Ensino Médio, alinhadas à BNCC e ao currículo da escola."
-          },
-          {
-            "tipo": "item",
-            "texto": "Desenvolver estratégias de ensino que integrem os conhecimentos científicos à aprendizagem."
-          },
-          {
-            "tipo": "item",
-            "texto": "Elaborar atividades, avaliações e simulados, incluindo questões nos formatos ENEM e vestibulares."
-          },
-          {
-            "tipo": "item",
-            "texto": "Realizar práticas experimentais, observando os protocolos de segurança e o uso adequado de materiais e equipamentos do laboratório."
-          },
-          {
-            "tipo": "item",
-            "texto": "Desenvolver projetos e atividades investigativas que estimulem o pensamento científico, crítico e analítico dos estudantes."
-          },
-          {
-            "tipo": "item",
-            "texto": "Aplicar metodologias ativas que favoreçam o protagonismo, a autonomia e o envolvimento dos alunos no processo de aprendizagem."
-          },
-          {
-            "tipo": "item",
-            "texto": "Relacionar os conteúdos de Química a situações do cotidiano, integrando ciência, tecnologia, meio ambiente e sociedade."
-          },
-          {
-            "tipo": "item",
-            "texto": "Acompanhar a aprendizagem dos estudantes, registrar resultados, oferecer devolutivas e propor intervenções pedagógicas sempre que necessário."
-          },
-          {
-            "tipo": "item",
-            "texto": "Elaborar planos de aula e materiais didáticos alinhados às diretrizes pedagógicas da instituição."
-          },
-          {
-            "tipo": "item",
-            "texto": "Trabalhar colaborativamente com a equipe docente e a coordenação pedagógica, contribuindo para a formação acadêmica e integral dos estudantes."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Domínio dos conteúdos de Química do Ensino Médio e das competências previstas na BNCC."
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência em docência de Química no Ensino Médio."
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência na preparação de estudantes para o ENEM e vestibulares."
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência na elaboração de avaliações, simulados e materiais didáticos."
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência na condução de atividades experimentais, com conhecimento dos protocolos de segurança em laboratório."
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência em instituições de ensino bilíngue será considerada um diferencial."
-          },
-          {
-            "tipo": "subtitulo",
-            "texto": "Características pessoais desejadas:"
-          },
-          {
-            "tipo": "item",
-            "texto": "Domínio do conteúdo e didática clara e objetiva."
-          },
-          {
-            "tipo": "item",
-            "texto": "Organização, planejamento e proatividade."
-          },
-          {
-            "tipo": "item",
-            "texto": "Comunicação respeitosa e habilidade para trabalhar em equipe."
-          },
-          {
-            "tipo": "item",
-            "texto": "Flexibilidade e capacidade de adaptação a diferentes estratégias de ensino."
-          },
-          {
-            "tipo": "item",
-            "texto": "Compromisso com a aprendizagem e o desenvolvimento integral dos estudantes."
-          },
-          {
-            "tipo": "item",
-            "texto": "Alinhamento à missão, à visão e aos valores institucionais da Associação Escola do Futuro."
-          }
-        ]
-      },
-      {
-        "titulo": "Informações adicionais",
-        "blocos": [
-          {
-            "tipo": "texto",
-            "texto": "● Benefícios:"
-          },
-          {
-            "tipo": "texto",
-            "texto": "VA"
-          },
-          {
-            "tipo": "texto",
-            "texto": "VT"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Convênio médico"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Convênio odontológico"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Convênio farmácia"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Seguro de Vida"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Alimentação na instituição s/custo"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Convênio Totalpass"
-          }
-        ]
-      }
-    ]
-  },
   "13042416": {
     "fonte": "texto",
     "secoes": [
@@ -8617,116 +8469,6 @@
           {
             "tipo": "item",
             "texto": "Disponibilidade para trabalhar no modelo híbrido 3x2 em São Paulo (região do Morumbi)"
-          }
-        ]
-      }
-    ]
-  },
-  "1000021230": {
-    "fonte": "html",
-    "secoes": [
-      {
-        "titulo": "Responsabilidades",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Elaborar recursos e outras peças processuais trabalhistas."
-          },
-          {
-            "tipo": "item",
-            "texto": "Controlar prazos e acompanhar processos."
-          },
-          {
-            "tipo": "item",
-            "texto": "Acompanhar pautas de julgamento e realizar sustentações orais."
-          },
-          {
-            "tipo": "item",
-            "texto": "Participar de audiências e prestar suporte a clientes."
-          }
-        ]
-      },
-      {
-        "titulo": "Jornada",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Segunda a sexta-feira, das 9h às 18h."
-          }
-        ]
-      },
-      {
-        "titulo": "Requisitos",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Graduação em Direito e inscrição ativa na OAB."
-          },
-          {
-            "tipo": "item",
-            "texto": "Experiência mínima de um ano na área trabalhista."
-          },
-          {
-            "tipo": "item",
-            "texto": "Vivência em contencioso trabalhista bancário ou na defesa de reclamadas."
-          },
-          {
-            "tipo": "item",
-            "texto": "Boa redação jurídica e capacidade para elaborar recursos e peças processuais."
-          },
-          {
-            "tipo": "item",
-            "texto": "Organização para controle de prazos e acompanhamento processual."
-          }
-        ]
-      },
-      {
-        "titulo": "Competências comportamentais",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Proatividade e senso de responsabilidade."
-          },
-          {
-            "tipo": "item",
-            "texto": "Organização e atenção aos detalhes."
-          },
-          {
-            "tipo": "item",
-            "texto": "Comunicação clara e postura profissional no contato com clientes e em audiências."
-          }
-        ]
-      },
-      {
-        "titulo": "Diferenciais",
-        "blocos": [
-          {
-            "tipo": "item",
-            "texto": "Experiência anterior em escritórios de advocacia trabalhista."
-          },
-          {
-            "tipo": "item",
-            "texto": "Atuação em processos trabalhistas envolvendo instituições financeiras."
-          },
-          {
-            "tipo": "item",
-            "texto": "Seguro de Vida"
-          },
-          {
-            "tipo": "item",
-            "texto": "Vale Refeição: R$ 46,10 por dia útil"
-          },
-          {
-            "tipo": "item",
-            "texto": "Indenização de Férias com adicional de 1/3"
-          },
-          {
-            "tipo": "item",
-            "texto": "Indenização de 13º"
-          },
-          {
-            "tipo": "item",
-            "texto": "Total Pass"
           }
         ]
       }
@@ -81498,6 +81240,646 @@
           {
             "tipo": "texto",
             "texto": "Realizamos encontros presenciais na cidade de São Paulo (não se preocupe, os custos de transporte e alimentação são por conta da Helppi)."
+          }
+        ]
+      }
+    ]
+  },
+  "13081303": {
+    "fonte": "html",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Executar atividades administrativas de apoio à área de Saúde, Segurança e Meio Ambiente (SSMA), envolvendo organização e controle de documentos físicos e digitais, atualização de planilhas, indicadores e sistemas corporativos, atendimento telefônico e suporte às rotinas operacionais do setor;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Realizar cotações, elaborar mapas comparativos, acompanhar solicitações de compras e processos de aprovação, efetuar lançamentos e controles de notas fiscais, além de apoiar o cadastro de fornecedores e a abertura de chamados internos;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Apoiar a gestão documental da área, incluindo organização, digitalização, arquivamento e controle de documentos físicos e eletrônicos;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Prestar suporte administrativo à gestão da Brigada de Incêndio, realizando controle de brigadistas, atualização de cadastros, emissão de crachás, organização de treinamentos, acompanhamento de pendências e arquivamento de certificados, atestados e listas de presença;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Auxiliar na organização de campanhas preventivas, SIPAT, integrações institucionais e demais ações de segurança, incluindo convocações, registros de participantes e preparação de materiais;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Apoiar os controles administrativos relacionados aos acidentes de trabalho, acompanhando registros, documentação, lançamentos e atualização de informações nos sistemas corporativos, conforme procedimentos estabelecidos e orientações da equipe técnica;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Manter atualizados os controles, indicadores e registros administrativos da área, contribuindo para a organização e o acompanhamento das atividades do setor;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Realizar todas as atividades em conformidade com as normas e procedimentos institucionais, mantendo o alinhamento às premissas de saúde, segurança e meio ambiente."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Ensino médio completo."
+          },
+          {
+            "tipo": "item",
+            "texto": "Experiência anterior em rotinas administrativas será considerada um diferencial."
+          },
+          {
+            "tipo": "item",
+            "texto": "Conhecimentos em Pacote Office, especialmente Excel, organização documental, utilização de sistemas e controles administrativos."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "item",
+            "texto": "Você poderá ser direcionado(a) para oportunidades na unidade"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Vila Nova Star - SP"
+          },
+          {
+            "tipo": "item",
+            "texto": "Trabalhamos com diferentes escalas (diurno e/ou noturno), alinhadas à sua disponibilidade;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Oferecemos treinamento inicial em horário comercial — é importante ter disponibilidade para essa etapa."
+          },
+          {
+            "tipo": "item",
+            "texto": "Aqui você encontra um pacote de benefícios pensado para o seu bem-estar e desenvolvimento:"
+          },
+          {
+            "tipo": "item",
+            "texto": "🏥"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Assistência médica"
+          },
+          {
+            "tipo": "texto",
+            "texto": "(extensivo a dependentes);"
+          },
+          {
+            "tipo": "item",
+            "texto": "😁"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Assistência odontológica"
+          },
+          {
+            "tipo": "texto",
+            "texto": "(extensivo a dependentes);"
+          },
+          {
+            "tipo": "item",
+            "texto": "🍽️"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Refeitório no local"
+          },
+          {
+            "tipo": "texto",
+            "texto": "(de acordo com a unidade);"
+          },
+          {
+            "tipo": "item",
+            "texto": "🎯"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Clube de Parcerias Rede D'Or"
+          },
+          {
+            "tipo": "texto",
+            "texto": "(descontos e vantagens exclusivas);"
+          },
+          {
+            "tipo": "item",
+            "texto": "🛡️"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Seguro de vida;"
+          },
+          {
+            "tipo": "item",
+            "texto": "🤝"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Convênios com empresas parceiras;"
+          },
+          {
+            "tipo": "item",
+            "texto": "📚"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Acesso aos treinamentos da Academia Rede D'Or"
+          },
+          {
+            "tipo": "texto",
+            "texto": "(desenvolvimento contínuo);"
+          },
+          {
+            "tipo": "item",
+            "texto": "💰"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Bônus por resultados"
+          },
+          {
+            "tipo": "texto",
+            "texto": "(conforme atingimento e elegibilidade)."
+          }
+        ]
+      }
+    ]
+  },
+  "13081350": {
+    "fonte": "html",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Como será o seu dia a dia"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "(spoiler: gerar muitos sorrisos faz parte do pacote)!"
+          },
+          {
+            "tipo": "item",
+            "texto": "A gente"
+          },
+          {
+            "tipo": "texto",
+            "texto": "contará com você para as atividades de atendimento aos clientes do"
+          },
+          {
+            "tipo": "texto",
+            "texto": "restaurante. Confira detalhes!"
+          },
+          {
+            "tipo": "item",
+            "texto": "Conferir"
+          },
+          {
+            "tipo": "texto",
+            "texto": "o cardápio, brindes, sistema de som e ar-condicionado, garantindo que o"
+          },
+          {
+            "tipo": "texto",
+            "texto": "salão esteja organizado;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Realizar"
+          },
+          {
+            "tipo": "texto",
+            "texto": "pesquisas rápidas com os clientes;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Buscar"
+          },
+          {
+            "tipo": "texto",
+            "texto": "sempre a satisfação dos clientes se antecipando as suas necessidades;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Suporte"
+          },
+          {
+            "tipo": "texto",
+            "texto": "aos clientes na utilização dos totens de atendimento;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Auxiliar"
+          },
+          {
+            "tipo": "texto",
+            "texto": "o cliente na experiência Digital, garantindo sugestões do cardápio e"
+          },
+          {
+            "tipo": "texto",
+            "texto": "vendas adicionais, através dos totens, Peça e Retire, Pós Venda e McCafé;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Garantir"
+          },
+          {
+            "tipo": "texto",
+            "texto": "a satisfação da experiência familiar."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Ingrediente que não pode faltar 🍔"
+          },
+          {
+            "tipo": "item",
+            "texto": "Ensino médio cursando ou completo."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Benefícios que deixam tudo ainda mais gostoso 😋"
+          },
+          {
+            "tipo": "item",
+            "texto": "Assistência Médica"
+          },
+          {
+            "tipo": "item",
+            "texto": "Assistência Odontológica;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vale transporte;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Refeição no local;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Gympass;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Seguro de vida;"
+          },
+          {
+            "tipo": "item",
+            "texto": "PPR - Participação nos lucros."
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Pronto para uma experiência tão inesquecível quanto um Big Mac? Se inscreva! ⌨"
+          }
+        ]
+      }
+    ]
+  },
+  "13081349": {
+    "fonte": "html",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Como será o seu dia a dia"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "(spoiler: gerar muitos sorrisos faz parte do pacote)!"
+          },
+          {
+            "tipo": "item",
+            "texto": "A gente contará com você para as atividades operacionais do restaurante: preparar e montar os pedidos; atendimento ao cliente e, também, garantir que ambiente e equipamentos estejam sempre limpos. Confira detalhes!"
+          },
+          {
+            "tipo": "item",
+            "texto": "Atender aos clientes é uma das partes mais importantes do trabalho: é nossa prioridade gerar sorrisos! Você, como atendente, será responsável pelo atendimento nos nossos restaurantes, com atividades como gerar os pedidos e receber o pagamento, inclusive no nosso Drive-Tudo."
+          },
+          {
+            "tipo": "item",
+            "texto": "Preparar as delícias que saem da nossa cozinha: sanduíches, McFritas, bebidas e sobremesas, como a nossa famosa casquinha. 🍦"
+          },
+          {
+            "tipo": "item",
+            "texto": "Você será treinado para operar equipamentos apropriados e, também, sobre como manter nosso super padrão de qualidade, higiene, limpeza e segurança."
+          },
+          {
+            "tipo": "item",
+            "texto": "Limpar a e higienizar nossos equipamentos, pisos, cadeiras, mesas e instalações do restaurante e arredores, sempre de acordo com as orientações e manual de operação."
+          },
+          {
+            "tipo": "item",
+            "texto": "Participar de nossos programas de treinamento, integração e comunicação por meio de reuniões, webinares, sessões de participação e cursos técnicos. O objetivo é garantir que você esteja sempre atualizado tanto na parte técnica quanto operacional."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Ingrediente que não pode faltar 🍔"
+          },
+          {
+            "tipo": "item",
+            "texto": "Ensino médio cursando ou completo."
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "A gente vai amar muito se você... 😍"
+          },
+          {
+            "tipo": "item",
+            "texto": "Faz questão de tornar as coisas mais fáceis para as pessoas"
+          },
+          {
+            "tipo": "item",
+            "texto": "Adora gerar sorrisos 😀"
+          },
+          {
+            "tipo": "item",
+            "texto": "Ama contato pessoal e sempre busca oportunidades para interação 🗨"
+          },
+          {
+            "tipo": "item",
+            "texto": "Entende que as necessidades das pessoas são mais importantes do que qualquer tarefa"
+          },
+          {
+            "tipo": "item",
+            "texto": "É comprometido com o bom tratamento entre as pessoas e coloca o respeito acima de tudo"
+          },
+          {
+            "tipo": "item",
+            "texto": "Celebra as diferenças e acredita que cada cliente e cada experiência são únicos!"
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Benefícios que deixam tudo ainda mais gostoso 😋"
+          },
+          {
+            "tipo": "item",
+            "texto": "Assistência Médica"
+          },
+          {
+            "tipo": "item",
+            "texto": "Assistência Odontológica;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vale transporte;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Refeição no local;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Wellhub;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Seguro de vida;"
+          },
+          {
+            "tipo": "item",
+            "texto": "PPR - Participação nos resultados."
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Pronto para uma experiência tão inesquecível quanto um Big Mac? Se inscreva! ⌨"
+          }
+        ]
+      }
+    ]
+  },
+  "13081307": {
+    "fonte": "html",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Como será o seu dia a dia"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "(spoiler: gerar muitos sorrisos faz parte do pacote)!"
+          },
+          {
+            "tipo": "item",
+            "texto": "A gente contará com você para as atividades operacionais do restaurante: preparar e montar os pedidos; atendimento ao cliente e, também, garantir que ambiente e equipamentos estejam sempre limpos. Confira detalhes!"
+          },
+          {
+            "tipo": "item",
+            "texto": "Atender aos clientes é uma das partes mais importantes do trabalho: é nossa prioridade gerar sorrisos! Você, como atendente, será responsável pelo atendimento nos nossos restaurantes, com atividades como gerar os pedidos e receber o pagamento, inclusive no nosso Drive-Tudo."
+          },
+          {
+            "tipo": "item",
+            "texto": "Preparar as delícias que saem da nossa cozinha: sanduíches, McFritas, bebidas e sobremesas, como a nossa famosa casquinha. 🍦"
+          },
+          {
+            "tipo": "item",
+            "texto": "Você será treinado para operar equipamentos apropriados e, também, sobre como manter nosso super padrão de qualidade, higiene, limpeza e segurança."
+          },
+          {
+            "tipo": "item",
+            "texto": "Limpar a e higienizar nossos equipamentos, pisos, cadeiras, mesas e instalações do restaurante e arredores, sempre de acordo com as orientações e manual de operação."
+          },
+          {
+            "tipo": "item",
+            "texto": "Participar de nossos programas de treinamento, integração e comunicação por meio de reuniões, webinares, sessões de participação e cursos técnicos. O objetivo é garantir que você esteja sempre atualizado tanto na parte técnica quanto operacional."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Ingrediente que não pode faltar 🍔"
+          },
+          {
+            "tipo": "item",
+            "texto": "Ensino médio cursando ou completo."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Benefícios que deixam tudo ainda mais gostoso 😋"
+          },
+          {
+            "tipo": "item",
+            "texto": "Assistência Médica"
+          },
+          {
+            "tipo": "item",
+            "texto": "Assistência Odontológica;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vale transporte;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Refeição no local;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Gympass;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Seguro de vida;"
+          },
+          {
+            "tipo": "item",
+            "texto": "PPR - Participação nos lucros."
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Pronto para uma experiência tão inesquecível quanto um Big Mac? Se inscreva! ⌨"
+          }
+        ]
+      }
+    ]
+  },
+  "13081306": {
+    "fonte": "html",
+    "secoes": [
+      {
+        "titulo": "Responsabilidades",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Como será o seu dia a dia"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "(spoiler: gerar muitos sorrisos faz parte do pacote)!"
+          },
+          {
+            "tipo": "item",
+            "texto": "Prestar atendimento aos clientes nos pontos de vendas;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Preparar sanduíches, bebidas e sobremesas, dentro de padrões de qualidade, higiene, limpeza e segurança pré-definidas;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Realizar a limpeza e higienização das estações de trabalho, pisos, cadeiras, mesas e instalações do restaurante, de acordo com orientações recebidas e manual de operação."
+          }
+        ]
+      },
+      {
+        "titulo": "Requisitos",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "Ingrediente que não pode faltar 🍔"
+          },
+          {
+            "tipo": "item",
+            "texto": "Ensino médio completo ou cursando."
+          }
+        ]
+      },
+      {
+        "titulo": "Informações adicionais",
+        "blocos": [
+          {
+            "tipo": "subtitulo",
+            "texto": "A gente vai amar muito se você... 😍"
+          },
+          {
+            "tipo": "item",
+            "texto": "Faz questão de tornar as coisas mais fáceis para as pessoas"
+          },
+          {
+            "tipo": "item",
+            "texto": "Adora gerar sorrisos 😀"
+          },
+          {
+            "tipo": "item",
+            "texto": "Ama contato pessoal e sempre busca oportunidades para interação 🗨"
+          },
+          {
+            "tipo": "item",
+            "texto": "Entende que as necessidades das pessoas são mais importantes do que qualquer tarefa"
+          },
+          {
+            "tipo": "item",
+            "texto": "É comprometido com o bom tratamento entre as pessoas e coloca o respeito acima de tudo"
+          },
+          {
+            "tipo": "item",
+            "texto": "Celebra as diferenças e acredita que cada cliente e cada experiência são únicos!"
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Benefícios que deixam tudo ainda mais gostoso 😋"
+          },
+          {
+            "tipo": "item",
+            "texto": "Assistência Médica"
+          },
+          {
+            "tipo": "item",
+            "texto": "Assistência Odontológica;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Vale transporte;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Refeição no local;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Gympass;"
+          },
+          {
+            "tipo": "item",
+            "texto": "Seguro de vida."
+          },
+          {
+            "tipo": "subtitulo",
+            "texto": "Pronto para uma experiência tão inesquecível quanto um Big Mac? Se inscreva! ⌨"
           }
         ]
       }
